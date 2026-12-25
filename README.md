@@ -24,7 +24,8 @@ GitHub Pages            Cloudflare              külastaja
 |------|------|
 | `index.html` | esileht — GIMP-i faili `temper.xcf` kompositsioon: taust, kolm keelesilti, kolm tervet fotokaarti, kiri kaartide all, Facebook |
 | `shoemaker.html` | kingsepp (Kriuks): tekst, hind (alates 2500 €), protsess, video, galerii, kontakt |
-| `mantis.html` | kung fu: treeningud, koolituse sisu + treeningprogrammi PDF (avaneb uues aknas keele järgi), mida saab teha (kung fu kaardil link „wushu/kung fu selgitus“ avab selgitusakna; allveekungfu juures WaterFightsi üldidee ja reeglid, ingliskeelsed PDF-id Drive'is), stiil, meister Wulf, liin, vormid ja vormisarjad (摘要 Zhāiyào: õppekavas osad 1–6, meister Wangi sõnul Weifangi materjalis kümme; 分身八肘 Fēnshēn Bāzhǒu neli osa; osade loend kaardil; vormidel õppetase: algtase, kesktase, edasijõudnute tase), väike ja suur qínná (tekstina: 小擒拿 õppeosad 1–5, 大擒拿 6–10, kumbki 36 tehnikat; viie värava õppekavaga üks-ühele ei kattu), ajatelg (2023 kirjes bàishī mull), dokumendid (1991–92, 2023, nõunikuks nimetamine ja kesktaseme lõputunnistus 2026) |
+| `et/mantis/`, `en/mantis/`, `zh/mantis/` | kung fu, igal keelel oma leht ja aadress. **Ehitatud failid, ära muuda käsitsi:** allikas on `content/kungfu/leht.html`, vt „Kung fu leht“ |
+| `mantis.html` | kung fu lehe vana aadress: suunab `?lang=` või salvestatud valiku järgi õigele keelelehele (JavaScriptiga, parameetrid ja ankur jäävad alles), muidu näitab kolme keelelinki |
 | `books.html` | raamatud: „Meister Wulf“ (eesti k, ilmub okt 2026), „Raudvaal“ (e-raamat, järg, ilmub järjejutuna; proloog avaneb nupust „Loe proloogi“, nupp „Loe veebis“ viib lugemislehele) ja 狼的印记 (hiina k) — tutvustus avaneb nupust „Loe raamatust“, näidis-PDF; „Lola ja Lohe päästesalk“ (Markus Saksatamm, näidis nupust, ostulink Apollosse) |
 | `raudvaal/index.html` | „Raudvaal“ lugemisleht: sisukord osade kaupa, tasuta proloog ja I peatükk, koodiga avanevad tasulised peatükid, mullid (tõlge, seletus, pilt, heli) ikoonidega, sõnastik, lugemisjärg (vt „E-raamat „Raudvaal““) |
 | `404.html` | vealehekülg |
@@ -49,7 +50,7 @@ Klikitav ala on iga tüki tegelik kuju (`clip-path: polygon`), mitte
 ristkülik — nii ei jää läbipaistev nurk teise tüki ette. Kolm kaarti on
 terved (ei kata üksteist): kingsepp `shoemaker.webp`, kung fu
 `mantis-card.webp`, raamatud `books-card.webp`. Sama kung fu kaart on
-`mantis.html` päises.
+kung fu lehtede avavaates.
 
 ### Keeled
 
@@ -66,8 +67,14 @@ kõik sisemised lingid (jaluse menüü, logo) kannavad atribuuti
 `?lang=…` uuesti (`MW.keepLang`). Valik on ülimuslik ka vana ajalookirje
 või kõrvalise lingi `?lang=` ees (URL kirjutatakse valitud keelele) ja
 tagasi-nupuga (bfcache) taastatud leht võtab vahepeal mujal valitud keele.
-Keelevahetusel saadetakse `document`-ile sündmus `mw:lang` (kung fu lehe
-treeningprogrammi link vahetab selle peale PDF-faili).
+Keelevahetusel saadetakse `document`-ile sündmus `mw:lang` (lehe skript
+saab selle peale lingi või pildi vahetada).
+
+**Erand on kung fu leht:** igal keelel on oma aadress (`/et/mantis/` jne) ja leht on selles
+keeles alati, ka siis, kui varem on valitud teine keel (`<html data-fixed-lang>`). Keelesildid on
+seal tavalised lingid. Varem salvestatud valikut leht ise ei muuda; lehe keel jääb meelde, kui
+külastaja vahetab sildilt keelt või läheb siit logo või jaluse kaudu edasi. Teistel lehtedel on
+selle lehe lingil `data-lang-href="/{lang}/mantis/"`, millest `site.js` teeb õige aadressi.
 
 Uue keele­teksti lisamiseks kirjuta kolm elementi kõrvuti:
 
@@ -79,8 +86,10 @@ Uue keele­teksti lisamiseks kirjuta kolm elementi kõrvuti:
 
 ```
 index.html, shoemaker.html, mantis.html, books.html, 404.html
+et/mantis/, en/mantis/, zh/mantis/   kung fu leht igas keeles (ehitatud failid)
 assets/
-  site.css, site.js        ühised stiilid ja keelevalik
+  site.css, site.js        ühised stiilid ja keelevalik (site.js lingil on ?v=, muutmisel uuenda index/shoemaker/books)
+  mantis.css, mantis.js    kung fu lehe stiilid ja abimehed (selgitusaken, aadressi kopeerimine)
   landing/                 esilehe tükid: bg.jpg (taust), tere/hello/nihao,
                            shoemaker/mantis-card/books-card (.webp, läbipaistvad), og.jpg
   logo/                    wulf-logo-320/640 (.webp, .png)
@@ -88,7 +97,7 @@ assets/
   shoemaker/orig/          samad fotod töötlemata värvides — avanevad galeriis klõpsu peale suurelt
   kungfu/                  tunnistus 1991–92, pärimusregister 2023, ametikiri (nõunik) ja kesktaseme lõputunnistus 2026,
                            treeningprogramm-et/en/zh.pdf (koolituse tutvustus, avaneb uues aknas;
-                           ehitatakse allikast content/kungfu/, vt „Treeningprogrammi PDF“)
+                           vt „Treeningprogrammi PDF“), og-mantis.jpg (jagamispilt)
   books/                   kaaned (et, raudvaal, zh, lola), tagakaas, eesleht, linoollõiked (praegu kasutamata), näidis-PDF (hiina k),
                            lola-ja-lohe-lk5.jpg (näidis, avaneb nupust "Loe näidet")
   tolge.js, tolge.css      mullid: tõlge, seletus, pilt, heli + ikoonid (kasutavad lugemisleht ja kung fu leht)
@@ -97,12 +106,13 @@ raudvaal/
   sisu/*.json              ehitatud sisu: sisukord, peatükid (tasuta avatekstina, tasulised krüpteerituna), sõnastik
 content/raudvaal/          käsikirjad markdownina + sisukord.json (register) + saksa-tolked.json (tõlkesõnastik)
                            + lisad.json (seletused, pildid, helid); repos ainult tasuta peatükid
-content/kungfu/            treeningprogramm-et/en/zh.html + treeningprogramm.css: kung fu koolituse
+content/kungfu/            leht.html: kung fu lehe allikas kolmes keeles (vt „Kung fu leht“);
+                           treeningprogramm-et/en/zh.html + treeningprogramm.css: kung fu koolituse
                            tutvustuse (viis väravat) allikas, millest ehitatakse assets/kungfu/*.pdf
 assets/raudvaal/pildid/    lisamullide pildid (Commons, vaba litsents; kompass-hoovus.svg on oma joonis)
 assets/raudvaal/heli/      heliillustratsioonid (sünteesitud) + das-boot-alarm.mp3
 scripts/                   import-kasikiri.py (.odt/.docx -> markdown), build-raudvaal.mjs (markdown -> sisu/*.json),
-                           pildid.py (Commons), heli.py (helid), build-treeningprogramm.mjs (html -> kung fu PDF-id)
+                           pildid.py (Commons), heli.py (helid), build-mantis.mjs (leht.html -> kung fu lehed), build-treeningprogramm.mjs (html -> kung fu PDF-id)
 kasikiri/                  (gitignore) toorkäsikirjad .odt/.docx, kust importer loeb
 favicon.svg, robots.txt, sitemap.xml, CNAME, .nojekyll
 ```
@@ -119,11 +129,37 @@ Klõps pildil avab kaustast `orig/` originaali õigetes värvides; klõps
 ükskõik kuhu (või Esc) sulgeb. Uue pildi lisamisel pane töödeldud
 versioon `shoemaker/` ja originaal sama nimega `shoemaker/orig/` alla.
 
+### Kung fu leht
+
+Kõik kolm keelt on ühes failis `content/kungfu/leht.html`. Pärast muutmist ehita lehed uuesti:
+
+```sh
+node scripts/build-mantis.mjs            # kirjutab et|en|zh/mantis/index.html; lisapakette pole vaja
+node scripts/build-mantis.mjs --check    # ainult kontrollib, kas ehitatud lehed vastavad allikale
+```
+
+- Tekst: kolm elementi kõrvuti (`data-l="et|en|zh"`). Atribuut keele järgi: `alt:et="…" alt:en="…" alt:zh="…"`.
+- `{{v:/assets/…}}` lisab failile versiooninumbri (SHA-1 esimesed 8 märki). Kui vahetad PDF-i, CSS-i või JS-i, ehita lehed uuesti.
+- Skript lõpetab veateatega, kui mõni tõlge puudub, ankur või fail ei klapi, id kordub, pildil pole
+  `alt`-i või link on tühi (`href="#"`). Ta lisab ka `canonical`, `hreflang` ja JSON-LD (`WebPage`, `Service`)
+  ning märgib eesti- ja ingliskeelsel lehel hiina märgid keelega `zh-Hans`.
+- Jaotiste ankrud on kõigis keeltes samad ja püsivad: `#treening`, `#alustamine`, `#opetaja`, `#viis-varavat`,
+  `#lisaks`, `#liin` (`#stiil`, `#wang`, `#vormid`, `#qinna`, `#wushu`), `#dokumendid`, `#kontakt`. Vanu ära muuda,
+  neile võib olla viidatud.
+- Leht on minavormis. Õpetaja avalik nimi on „Meister Wulf“ ja hiina keeles 苏武海; pärisnime ei kirjuta teksti,
+  `alt`-i, linkidesse ega metaandmetesse. Dokumendifotodel ja PDF-ides võib see olla.
+- Sisukorra järjekord: harjutuse näide ja tunni osad, alustamine, õpetaja, viis väravat (oskus ja vormid; 4 ja 5 on
+  edasijõudnute materjal), relvaõpe ja allveekungfu, stiil ja õpetusliin (vormidel õppetase; 摘要 Zhāiyào õppekavas
+  osad 1–6, meister Wangi sõnul Weifangi materjalis kümme; 分身八肘 Fēnshēn Bāzhǒu neli osa; qínná õppeosad 1–5 ja
+  6–10, viie väravaga üks-ühele ei kattu), ajajoon ja dokumendid, kontakt.
+- Wushu ja kungfu selgitus on lehel ühes eksemplaris avatava lõiguna (`#wushu`, töötab ka JavaScriptita);
+  `data-ava-aken="wushu"` näitab sama teksti aknas.
+
 ### Treeningprogrammi PDF
 
 Kung fu lehe nupp „Koolituse tutvustus (PDF)“ avab `assets/kungfu/treeningprogramm-<keel>.pdf`
-parajasti valitud keeles. Lingil on versiooninumber `?v=` (PDF-faili SHA-1 esimesed 8 märki),
-et brauser ja Cloudflare ei näitaks vana koopiat; PDF-i vahetamisel uuenda see `mantis.html`-is.
+lehe keeles. Lingil on versiooninumber `?v=`, et brauser ja Cloudflare ei näitaks vana koopiat;
+PDF-i vahetamisel käivita `node scripts/build-mantis.mjs`, mis selle uuendab.
 
 **NB! Alates 29.10.2026 on saidil autori enda koostatud PDF-id** (Drive'i kaust, failid
 `treeningprogramm-et-3.pdf`, `training-programme-en-3.pdf`, `training-programme-zh-3.pdf`; A4, pildina,
@@ -359,9 +395,10 @@ E-posti aadressid pannakse kokku JavaScriptiga (`data-u` + `data-d`), et
 robotid neid lähtekoodist ei korjaks. Kingsepp: kriuks@suvi.ch; kung fu ja
 raamatud: meister.wulf@pm.me, tel 510 5573. Iga lehe jaluses (esilehel
 paremal all) on Facebooki link facebook.com/meister.von.wulf. Kung fu lehel
-viitab „treeneri kvalifikatsioon“ Eesti spordiregistri treeneri lehele
-(eesti k → `spordiregister.ee/et/treener/11202/…`, inglise ja hiina k →
-`/en/…`, ankur `#kutsed_kehtivad`).
+saab aadressi nupust kopeerida ja JavaScriptita on see loetav kujul „meister.wulf [at] pm.me“.
+„Treeneri kvalifikatsioon“ viitab Eesti spordiregistri kirjele ainult numbriga aadressil
+(`spordiregister.ee/et/treener/11202`, inglise ja hiina lehel `/en/…`, ankur `#kutsed_kehtivad`);
+register suunab sealt ise edasi.
 
 ---
 

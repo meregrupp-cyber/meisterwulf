@@ -1,0 +1,423 @@
+<!doctype html>
+<!--
+  Kung fu lehe allikas. Siit ehitab scripts/build-mantis.mjs kolm lehte:
+  /et/mantis/, /en/mantis/ ja /zh/mantis/. Muuda ainult seda faili ja ehita uuesti.
+
+  Iga tekst on kolmes keeles kõrvuti: data-l="et|en|zh". Atribuut keele järgi:
+  alt:et="…" alt:en="…" alt:zh="…". {{v:/fail}} lisab failile versiooninumbri.
+-->
+<html lang:et="et" lang:en="en" lang:zh="zh-Hans" data-lang="{{lang}}" data-fixed-lang="{{lang}}" data-page="mantis">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex" data-allikas>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-l="et">Palvetajaritsika kung fu eratunnid Laagri lähedal | Meister Wulf</title>
+<title data-l="en">Private Praying Mantis Kung Fu Lessons near Tallinn | Meister Wulf</title>
+<title data-l="zh">塔林近郊螳螂拳一对一教学 | Meister Wulf</title>
+<meta name="description"
+  content:et="Meister Wulf annab Saue vallas Veskimöldres palvetajaritsika kung fu eratunde. Treenime õues aasta ringi. Alustada saab alates 8–9 aasta vanusest. Küsi sobivat aega."
+  content:en="Meister Wulf gives private praying mantis kung fu lessons in Veskimöldre, Alliku village, near Tallinn. Outdoors all year round, usually from the age of eight or nine. Ask for a time."
+  content:zh="Meister Wulf 在爱沙尼亚塔林近郊 Alliku 村 Veskimöldre 一对一教授太极梅花螳螂拳。全年户外训练，一般八九岁起即可开始。欢迎预约。">
+<link rel="canonical" href="{{url}}">
+{{hreflang}}
+<meta name="theme-color" content="#07090c">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meisterwulf">
+<meta property="og:locale" content:et="et_EE" content:en="en_GB" content:zh="zh_CN">
+<meta property="og:title"
+  content:et="Palvetajaritsika kung fu eratunnid Laagri lähedal"
+  content:en="Private praying mantis kung fu lessons near Tallinn"
+  content:zh="塔林近郊螳螂拳一对一教学">
+<meta property="og:description"
+  content:et="Üks õpilane korraga, õues, aasta ringi. Veskimöldre, Alliku küla, Saue vald. Varasemat kogemust pole vaja."
+  content:en="One student at a time, outdoors, all year round. Veskimöldre, Alliku village, Saue Parish, Estonia. No previous experience needed."
+  content:zh="一次只教一名学员，全年户外训练。爱沙尼亚 Saue 区 Alliku 村 Veskimöldre。无需基础。">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://meisterwulf.com/assets/kungfu/og-mantis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt"
+  content:et="Sepiatoonis pilt: mees palvetajaritsika stiili asendis; kõrval kiri 太极梅花螳螂拳."
+  content:en="Sepia picture of a man in a praying mantis stance, beside the words 太极梅花螳螂拳."
+  content:zh="棕褐色图片：一名男子摆出螳螂拳架势，旁边写着“太极梅花螳螂拳”。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{v:/assets/site.css}}">
+<link rel="stylesheet" href="{{v:/assets/tolge.css}}">
+<link rel="stylesheet" href="{{v:/assets/mantis.css}}">
+<script src="{{v:/assets/site.js}}"></script>
+{{jsonld}}
+</head>
+<body class="page page-mantis has-lang">
+
+<a class="otse" href="#sisu"><span data-l="et">Otse sisu juurde</span><span data-l="en">Skip to content</span><span data-l="zh">跳到正文</span></a>
+
+<header class="pais">
+  <div class="wrap">
+    <a class="wulf" href="/" data-keep-lang>
+      <img src="/assets/logo/wulf-logo-320.webp" width="320" height="480" alt="" decoding="async">
+      <span class="wulf-caption"><span data-l="et">Tagasi esilehele</span><span data-l="en">Back to home</span><span data-l="zh">返回首页</span></span>
+    </a>
+    <nav class="langbar" aria-label="Keel · Language · 语言">
+      <a href="/et/mantis/" hreflang="et" lang="et" data-lang-link="et"><img src="/assets/landing/tere.webp" width="717" height="440" alt="eesti keel"></a>
+      <a href="/en/mantis/" hreflang="en" lang="en" data-lang-link="en"><img src="/assets/landing/hello.webp" width="764" height="430" alt="English"></a>
+      <a href="/zh/mantis/" hreflang="zh-Hans" lang="zh-Hans" data-lang-link="zh"><img src="/assets/landing/nihao.webp" width="711" height="432" alt="中文"></a>
+    </nav>
+  </div>
+</header>
+
+<div class="grain" aria-hidden="true"></div>
+
+<main id="sisu">
+  <div class="hero">
+    <p class="watermark" aria-hidden="true" lang="zh-Hans">螳螂拳</p>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">太极梅花螳螂拳 · Taiji Meihua Tanglangquan</p>
+        <h1><span data-l="et">Palvetajaritsika kung fu eratunnid Laagri lähedal</span><span data-l="en">Private praying mantis kung fu lessons near Tallinn</span><span data-l="zh">塔林近郊螳螂拳<span class="koos">一对一教学</span></span></h1>
+        <p class="lede" data-l="et">Õpetan Saue vallas Alliku külas Veskimöldres üht õpilast korraga. Harjutame aasta ringi õues ja lepime iga tunni aja eraldi kokku. Alustada saab üldjuhul alates 8–9 aasta vanusest. Varasemat kogemust pole vaja.</p>
+        <p class="lede" data-l="en">I teach one student at a time in Veskimöldre, Alliku village, Saue Parish, near Laagri in the Tallinn area of Estonia. We train outdoors all year round and agree the time of each lesson individually. Students can usually start from the age of eight or nine. No previous experience is needed.</p>
+        <p class="lede" data-l="zh">我在爱沙尼亚塔林近郊、Saue 区 Alliku 村 Veskimöldre（靠近 Laagri）授课，一次只教一名学员。全年在户外训练，每次上课的时间单独约定。一般八九岁起即可开始，无需任何基础。</p>
+        <div class="btn-row">
+          <a class="btn btn--solid" href="#kontakt"><span data-l="et">Küsi esimese tunni aega</span><span data-l="en">Ask about a first lesson</span><span data-l="zh">预约第一节课</span></a>
+          <a class="btn" href="#treening"><span data-l="et">Vaata, kuidas tund käib</span><span data-l="en">See how a lesson works</span><span data-l="zh">看看怎样上课</span></a>
+        </div>
+      </div>
+      <img class="photo-tilt" src="/assets/landing/mantis-card.webp" width="698" height="760" decoding="async"
+        alt:et="Sepiatoonis pilt: mees madalas palvetajaritsika asendis, üks käsi ees haakes, teine rinna ees."
+        alt:en="Sepia picture of a man in a low praying mantis stance, one hand hooked in front, the other held at the chest."
+        alt:zh="棕褐色图片：一名男子摆出低架螳螂拳姿势，一手在前成钩手，另一手护在胸前。">
+    </div>
+  </div>
+
+  <nav class="wrap sisukord" aria-label:et="Sisukord" aria-label:en="Contents" aria-label:zh="目录">
+    <ol>
+      <li><a href="#treening"><span data-l="et">Kuidas tund käib?</span><span data-l="en">How does a lesson work?</span><span data-l="zh">上课是什么样的？</span></a></li>
+      <li><a href="#alustamine"><span data-l="et">Kuidas alustada?</span><span data-l="en">How do I start?</span><span data-l="zh">怎样开始学习？</span></a></li>
+      <li><a href="#opetaja"><span data-l="et">Kes õpetab?</span><span data-l="en">Who teaches?</span><span data-l="zh">谁来教？</span></a></li>
+      <li><a href="#viis-varavat"><span data-l="et">Viis väravat</span><span data-l="en">The five gates</span><span data-l="zh">五关</span></a></li>
+      <li><a href="#liin"><span data-l="et">Stiil ja õpetusliin</span><span data-l="en">Style and lineage</span><span data-l="zh">拳种与传承</span></a></li>
+      <li><a href="#dokumendid"><span data-l="et">Ajajoon ja dokumendid</span><span data-l="en">Timeline and documents</span><span data-l="zh">年表与证书</span></a></li>
+      <li><a href="#kontakt"><span data-l="et">Kontakt</span><span data-l="en">Contact</span><span data-l="zh">联系</span></a></li>
+    </ol>
+  </nav>
+
+  <section class="section" id="treening">
+    <div class="wrap">
+      <h2><span data-l="et">Kuidas tund käib?</span><span data-l="en">How does a lesson work?</span><span data-l="zh">上课是什么样的？</span></h2>
+      <div class="cols">
+        <div>
+          <div class="card naide">
+            <h3><span data-l="et">Näide ühest harjutusest</span><span data-l="en">An example of one exercise</span><span data-l="zh">练习示例</span></h3>
+            <p data-l="et">Paariline toetab käe kergelt sinu käsivarrele ja muudab aeglaselt surve suunda. Kas märkad muutust ja suudad kaasa liikuda, ilma et kaotaksid tasakaalu? Nii harjutame kontakti ja tasakaalu.</p>
+            <p data-l="en">Your partner rests a hand lightly on your forearm and slowly changes the direction of the pressure. Can you notice the change and move with it without losing your balance? This is how we practise contact and balance.</p>
+            <p data-l="zh">同伴把手轻轻搭在你的前臂上，慢慢改变用力的方向。你能察觉到变化，并跟着移动而不失去平衡吗？我们就是这样练习接触与平衡的。</p>
+          </div>
+          <p data-l="et">Sama liigutust harjutad algul üksinda ja hiljem paarilisega. Iga tunni panen kokku õpilase järgi: tema keha, eesmärgi ja aja järgi.</p>
+          <p data-l="en">You practise the same movement first on your own and later with a partner. I build every lesson around the student: their body, their goal and their time.</p>
+          <p data-l="zh">同一个动作，先独自练习，之后再与同伴练习。每一次课都根据学员本人来安排：他的身体、目标和时间。</p>
+        </div>
+        <div>
+          <h3><span data-l="et">Tavapärase tunni osad</span><span data-l="en">The parts of a usual lesson</span><span data-l="zh">一堂课通常怎样安排</span></h3>
+          <ol class="tund">
+            <li><span data-l="et"><strong>Soojendus.</strong> Keha soojendavad liikumised, liigeste liikuvusharjutused, põhiasendid ja sammud.</span><span data-l="en"><strong>Warm-up.</strong> Movements to warm the body, joint mobility exercises, basic stances and footwork.</span><span data-l="zh"><strong>热身。</strong>使身体逐步热起来的活动、关节活动练习、基本姿势和步法。</span></li>
+            <li><span data-l="et"><strong>Vormiharjutus.</strong> Vorm (套路, tàolù) on kindlas järjekorras harjutatav liigutuste jada. Harjutad oma taseme vormi tervikuna või lühemate osadena.</span><span data-l="en"><strong>Form practice.</strong> A form (套路, tàolù) is a sequence of movements practised in a set order. You practise the form of your level, either complete or in shorter sequences.</span><span data-l="zh"><strong>套路练习。</strong>套路是按固定顺序编排的一连串动作。完整练习当前阶段的套路，或练习其中较短的动作组合。</span></li>
+            <li><span data-l="et"><strong>Paaristöö.</strong> Kasutad õpitud liigutust kokkulepitud olukorras. Hiljem lisab paariline ühe muutuja.</span><span data-l="en"><strong>Partner practice.</strong> You apply a movement you have learnt in an agreed situation. Later your partner introduces one variable.</span><span data-l="zh"><strong>双人练习。</strong>在约定的情境中运用学过的动作；之后由同伴增加一个变化条件。</span></li>
+            <li><span data-l="et"><strong>Padi või matt.</strong> Löögitehnika, kukkumised või heited, vastavalt tasemele.</span><span data-l="en"><strong>Pads or mats.</strong> Striking technique, falling or throwing, as appropriate to your level.</span><span data-l="zh"><strong>靶垫或地垫。</strong>按学习阶段安排击打、倒地保护或摔法。</span></li>
+            <li><span data-l="et"><strong>Lõdvestus.</strong> Rahulik liikumine ja hingamine; tunni lõpetuseks kolm aeglast sammu.</span><span data-l="en"><strong>Cool-down.</strong> Gentle movement and breathing; the lesson ends with three slow steps.</span><span data-l="zh"><strong>整理活动。</strong>以缓和的动作和呼吸收尾，最后慢走三步结束训练。</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="alustamine">
+    <div class="wrap">
+      <h2><span data-l="et">Kuidas alustada?</span><span data-l="en">How do I start?</span><span data-l="zh">怎样开始学习？</span></h2>
+      <p data-l="et">Esimestel kuudel õpid põhiasendeid, samme ja esimest vormi: Zhǐlù (指路, „tee näitamine“). Hiina keelt pole vaja osata.</p>
+      <p data-l="en">In the first months you learn the basic stances, footwork and the first form, Zhǐlù (指路, “showing the way”). You do not need to know any Chinese.</p>
+      <p data-l="zh">最初几个月以基本姿势、步法和第一套套路“指路”（Zhǐlù）为重点。</p>
+      <p data-l="et">Enne paaristööd lepime kokku koormuse ja peatumismärguande: kui ütled „stopp“ või koputad kaks korda kiiresti, lõpetame harjutuse kohe.</p>
+      <p data-l="en">Before partner work we agree on the intensity and on a stop signal: if you say “stop” or tap twice quickly, we end the exercise at once.</p>
+      <p data-l="zh">双人练习之前，我们先约定用力程度和停止信号：说“停”或快速拍两下，练习立即停止。</p>
+      <ul class="keyfacts">
+        <li><b><span data-l="et">Üks-ühele</span><span data-l="en">One to one</span><span data-l="zh">一对一</span></b><span data-l="et">Gruppe ei ole. Õpetaja ja õpilane.</span><span data-l="en">No groups. Teacher and student.</span><span data-l="zh">不设团体班。只有师与徒。</span></li>
+        <li><b><span data-l="et">60–90 minutit</span><span data-l="en">60–90 minutes</span><span data-l="zh">60 至 90 分钟</span></b><span data-l="et">Nii kaua kestab üks tund. Ütle, millal sulle sobib, ja lepime aja kokku.</span><span data-l="en">This is how long a lesson lasts. Tell me when suits you and we will agree a time.</span><span data-l="zh">这是一堂课的时长。告诉我你方便的时间，我们再约定。</span></li>
+        <li><b><span data-l="et">Alati õues</span><span data-l="en">Always outdoors</span><span data-l="zh">始终在户外</span></b><span data-l="et">Treenime aasta ringi ja iga ilmaga. Riietu ilma järgi.</span><span data-l="en">We train all year round and in any weather. Dress for the weather.</span><span data-l="zh">全年训练，风雨无阻。请根据天气着装。</span></li>
+        <li><b>Veskimöldre</b><span data-l="et">Alliku küla, Saue vald, Laagri lähedal. Täpset kohta küsi minult.</span><span data-l="en">Alliku village, Saue Parish, near Laagri. Ask me for the exact place.</span><span data-l="zh">Saue 区 Alliku 村，靠近 Laagri。具体地点请向我询问。</span></li>
+        <li><b><span data-l="et">Alates 8–9 aastast</span><span data-l="en">From age 8–9</span><span data-l="zh">八九岁起</span></b><span data-l="et">Nooremate laste valmisolekut hindan eraldi.</span><span data-l="en">I assess younger children's readiness individually.</span><span data-l="zh">更小的孩子，我会单独评估是否适合开始。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="opetaja">
+    <div class="wrap">
+      <h2><span data-l="et">Kes õpetab?</span><span data-l="en">Who teaches?</span><span data-l="zh">谁来教？</span></h2>
+      <div class="cols">
+        <div>
+          <p class="nimi">Meister Wulf · 苏武海</p>
+          <p data-l="et">Aastatel 1991–1992 õppisin Tallinnas Wang Xiuyuani käe all. 2023. aastal võttis sama õpetaja mind Weifangis ametlikult oma õpilaseks. Olen kantud Taiji Tanglangquani üheksanda põlvkonna õpilasena pärimusregistrisse. Olen Eesti ainus atesteeritud palvetajaritsika stiili treener.</p>
+          <p data-l="en">In 1991–1992 I studied under Wang Xiuyuan in Tallinn. In 2023 the same teacher formally accepted me as his disciple in Weifang. I am entered in the lineage register as a ninth-generation disciple of Taiji Tanglangquan. I am the only certified praying mantis coach in Estonia.</p>
+          <p data-l="zh">1991 至 1992 年，我在塔林随王秀远师父学习。2023 年，他在潍坊正式收我为徒。我作为太极螳螂拳第九代弟子被载入传承谱。我是爱沙尼亚唯一经认证的螳螂拳教练。</p>
+          <p><a href="#dokumendid"><span data-l="et">Vaata tunnistusi ja registrikannet</span><span data-l="en">See the certificates and the register entry</span><span data-l="zh">查看证书与传承谱记载</span></a></p>
+        </div>
+        <div>
+          <h3><span data-l="et">Õigus õpetada</span><span data-l="en">Permission to teach</span><span data-l="zh">教学资格</span></h3>
+          <ul>
+            <li><span data-l="et"><strong>Eesti:</strong> mulle on omistatud wushu <a href="https://www.spordiregister.ee/et/treener/11202#kutsed_kehtivad" target="_blank" rel="noopener">treeneri kvalifikatsioon</a> (Eesti spordiregister).</span><span data-l="en"><strong>Estonia:</strong> I hold a wushu <a href="https://www.spordiregister.ee/en/treener/11202#kutsed_kehtivad" target="_blank" rel="noopener">coaching qualification</a> (Estonian Sports Register).</span><span data-l="zh"><strong>爱沙尼亚：</strong>我持有武术<a href="https://www.spordiregister.ee/en/treener/11202#kutsed_kehtivad" target="_blank" rel="noopener">教练资格</a>（爱沙尼亚体育登记处，英文）。</span></li>
+            <li><span data-l="et"><strong>Hiina:</strong> 2026. aasta kesktaseme lõputunnistus annab õiguse õpetada selle stiili alg- ja kesktaseme vorme.</span><span data-l="en"><strong>China:</strong> the intermediate completion certificate of 2026 grants the right to teach the beginner- and intermediate-level forms of the style.</span><span data-l="zh"><strong>中国：</strong>2026 年的中级结业证书同意我传授本拳种的初、中级套路。</span></li>
+          </ul>
+          <p><a href="#wushu" data-ava-aken="wushu"><span data-l="et">Mis vahe on wushul ja kung ful?</span><span data-l="en">What is the difference between wushu and kung fu?</span><span data-l="zh">“武术”和“功夫”有什么区别？</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="viis-varavat">
+    <div class="wrap">
+      <h2><span data-l="et">Viis väravat: mida sa õpid</span><span data-l="en">The five gates: what you learn</span><span data-l="zh">五关：你将学到什么</span></h2>
+      <p data-l="et">Värav tähendab siin õppeastet. Olen jaganud õppe viieks astmeks, lihtsamast keerukamani. Algaja alustab esimesest väravast. Edasi liigud siis, kui oskused on kontrollitud, mitte kindla aja möödudes.</p>
+      <p data-l="en">A gate here means a learning stage. I have divided the training into five stages, from simpler to more complex. A beginner starts at the first gate. You move on once your skills have been checked, not after a fixed length of time.</p>
+      <p data-l="zh">这里的“关”指学习阶段。我把学习内容分为五个阶段，由易到难。初学者从第一关开始。能否进入下一阶段取决于技能考核，而不是练习了多长时间。</p>
+      <table class="varavad">
+        <caption><span data-l="et">Kogu õpitee: oskus ja vormid igas väravas</span><span data-l="en">The whole path: the skill and the forms at each gate</span><span data-l="zh">完整的学习路径：每一关的本领与套路</span></caption>
+        <thead>
+          <tr><th scope="col"><span data-l="et">Värav</span><span data-l="en">Gate</span><span data-l="zh">关</span></th><th scope="col"><span data-l="et">Mida õpid</span><span data-l="en">What you learn</span><span data-l="zh">学习内容</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><span class="nr">1</span> <span class="zh" lang="zh-Hans">立身</span> <span class="py">lìshēn</span></th>
+            <td><strong><span data-l="et">Tasakaal ja põhiasendid.</span><span data-l="en">Balance and basic stances.</span><span data-l="zh">平衡与基本姿势。</span></strong> <span data-l="et">Õpid sammu tehes tasakaalu hoidma.</span><span data-l="en">You learn to keep your balance while stepping.</span><span data-l="zh">学会在移动步法时保持平衡。</span>
+              <span class="vorm"><span data-l="et">Vorm: Zhǐlù (指路)</span><span data-l="en">Form: Zhǐlù (指路)</span><span data-l="zh">套路：指路</span></span></td></tr>
+          <tr><th scope="row"><span class="nr">2</span> <span class="zh" lang="zh-Hans">明手</span> <span class="py">míngshǒu</span></th>
+            <td><strong><span data-l="et">Kätetöö ja kontakt.</span><span data-l="en">Handwork and contact.</span><span data-l="zh">手法与接触配合。</span></strong> <span data-l="et">Õpid tundma, millal ja kuidas paariline liikumissuunda muudab.</span><span data-l="en">You learn to feel when and how your partner changes direction.</span><span data-l="zh">学会察觉同伴何时、怎样改变动作方向。</span>
+              <span class="vorm"><span data-l="et">Vormid: Xiǎo Fǎnchē (小反车) ja Méihuālù (梅花路)</span><span data-l="en">Forms: Xiǎo Fǎnchē (小反车) and Méihuālù (梅花路)</span><span data-l="zh">套路：小反车、梅花路</span></span></td></tr>
+          <tr><th scope="row"><span class="nr">3</span> <span class="zh" lang="zh-Hans">懂劲</span> <span class="py">dǒngjìn</span></th>
+            <td><strong><span data-l="et">Jõu rakendamine ja ajastus.</span><span data-l="en">Applying force and timing.</span><span data-l="zh">发力与时机。</span></strong> <span data-l="et">Õpid kogu keha jõudu õigel hetkel kasutama.</span><span data-l="en">You learn to use the strength of your whole body at the right moment.</span><span data-l="zh">学会在恰当的时机运用全身的力量。</span>
+              <span class="vorm"><span data-l="et">Vormid: Lánjié (拦截) ja Bēngbù (崩步)</span><span data-l="en">Forms: Lánjié (拦截) and Bēngbù (崩步)</span><span data-l="zh">套路：拦截、崩步</span></span></td></tr>
+          <tr class="edasi"><th scope="row"><span class="nr">4</span> <span class="zh" lang="zh-Hans">分身</span> <span class="py">fēnshēn</span></th>
+            <td><strong><span data-l="et">Kogu keha koostöö lähivõitluses.</span><span data-l="en">Whole-body coordination at close range.</span><span data-l="zh">近身时的全身协调。</span></strong> <span data-l="et">Õpid lähidistantsil käte, jalgade ja kere tööd ühendama.</span><span data-l="en">You learn to combine the work of hands, legs and trunk at close range.</span><span data-l="zh">学会在近距离协调手、腿和躯干的动作。</span>
+              <span class="vorm"><span data-l="et">Edasijõudnute materjal: Fēnshēn Bāzhǒu (分身八肘), osad 1–4</span><span data-l="en">Advanced material: Fēnshēn Bāzhǒu (分身八肘), parts 1–4</span><span data-l="zh">进阶内容：分身八肘第一至第四段</span></span></td></tr>
+          <tr class="edasi"><th scope="row"><span class="nr">5</span> <span class="zh" lang="zh-Hans">摘要</span> <span class="py">zhāiyào</span></th>
+            <td><strong><span data-l="et">Oskuste ühendamine.</span><span data-l="en">Bringing skills together.</span><span data-l="zh">综合运用。</span></strong> <span data-l="et">Õpid olukorra järgi sobivat liikumist valima ja oma valikut selgitama.</span><span data-l="en">You learn to choose a movement that suits the situation and to explain your choice.</span><span data-l="zh">学会根据情境选择合适的动作，并说明自己的选择。</span>
+              <span class="vorm"><span data-l="et">Edasijõudnute materjal: Zhāiyào (摘要), osad 1–6, ja relvavormid</span><span data-l="en">Advanced material: Zhāiyào (摘要), parts 1–6, and weapon forms</span><span data-l="zh">进阶内容：摘要第一至第六段；器械套路</span></span></td></tr>
+        </tbody>
+      </table>
+      <p data-l="et">Alates teisest väravast lisandub qínná (擒拿): haarded, neist vabanemine ja kontrollivõtted. Neljas ja viies värav kirjeldavad kogu õppekava ulatust; 2026. aasta tunnistus kinnitab sõnaselgelt õigust õpetada alg- ja kesktaseme vorme.</p>
+      <p data-l="en">From the second gate onwards, qínná (擒拿) is added: grips, releases from grips and controlling techniques. The fourth and fifth gates describe the full extent of the curriculum; the certificate of 2026 expressly confirms the right to teach beginner- and intermediate-level forms.</p>
+      <p data-l="zh">从第二关起加入擒拿：抓握、解脱与控制技法。第四、第五关说明的是整个课程的范围；2026 年的证书明确同意传授的是初、中级套路。</p>
+      <p class="markus" data-l="et">Väravate järjestus on minu õppekorraldus. See ei ole meister Wang Xiuyuani ametlik astmestik ega Hiina duan-järk.</p>
+      <p class="markus" data-l="en">The sequence of gates is my own teaching arrangement. It is not Master Wang Xiuyuan's official grading system or a Chinese duan grade.</p>
+      <p class="markus" data-l="zh">五关的顺序是我自己的教学安排，不是王秀远师父的正式等级体系，也不对应中国武术段位。</p>
+      <div class="btn-row">
+        <a class="btn" id="pdf-open" target="_blank" rel="noopener" href:et="{{v:/assets/kungfu/treeningprogramm-et.pdf}}" href:en="{{v:/assets/kungfu/treeningprogramm-en.pdf}}" href:zh="{{v:/assets/kungfu/treeningprogramm-zh.pdf}}"><span data-l="et">Koolituse tutvustus (PDF)</span><span data-l="en">Training programme (PDF)</span><span data-l="zh">训练大纲（PDF）</span></a>
+        <a class="btn btn--solid" href="#kontakt"><span data-l="et">Küsi esimese tunni aega</span><span data-l="en">Ask about a first lesson</span><span data-l="zh">预约第一节课</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="lisaks">
+    <div class="wrap">
+      <h2><span data-l="et">Relvaõpe ja allveekungfu</span><span data-l="en">Weapons and underwater kung fu</span><span data-l="zh">器械与水下功夫</span></h2>
+      <div class="offer">
+        <div class="card">
+          <h3><span data-l="et">Relvaõpe</span><span data-l="en">Weapons training</span><span data-l="zh">器械</span></h3>
+          <p data-l="et">Liini treeningrelvad on saabel 刀 dāo, oda 枪 qiāng, sirgmõõk 剑 jiàn ja kepp 棍 gùn. Õpid keha ja vahendi koostööd, vahemaa hindamist ja vahendi kontrollimist. Relvavormid kuuluvad viiendasse väravasse.</p>
+          <p data-l="en">The training weapons of the lineage are the sabre 刀 dāo, spear 枪 qiāng, straight sword 剑 jiàn and staff 棍 gùn. You learn to coordinate body and implement, judge distance and keep control of the implement. Weapon forms belong to the fifth gate.</p>
+          <p data-l="zh">本门的训练器械有刀、枪、剑、棍。学习身体与器械的配合、距离判断以及对器械的控制。器械套路属于第五关。</p>
+          <p data-l="et">Relvaõpe aitab saavutada tugeva ja sitke keha ning on hea kardiotreening.</p>
+          <p data-l="en">Weapons training helps build a strong, resilient body and is good cardio.</p>
+          <p data-l="zh">器械训练有助于锻炼强健坚韧的身体，也是很好的心肺训练。</p>
+        </div>
+        <div class="card">
+          <h3><span data-l="et">Allveekungfu</span><span data-l="en">Underwater kung fu</span><span data-l="zh">水下功夫</span></h3>
+          <p data-l="et">Eraldi teema, mis ei kuulu viie värava õppekavasse. Vee all harjutatakse kukkumisi ja võitluskunstide põhimõtteid kolmemõõtmelises ruumis, alates ujumisest. Tunnid toimuvad, aega küsi eraldi.</p>
+          <p data-l="en">A separate subject that is not part of the five-gate curriculum. Falls and martial principles are practised under water, in three dimensions, starting from swimming. Lessons do take place; please ask separately about times.</p>
+          <p data-l="zh">这是独立的主题，不属于五关课程。在水下的三维空间里练习跌扑与武术原理，从游泳开始。目前有课，时间请另行询问。</p>
+          <ul>
+            <li><a href="https://drive.google.com/file/d/1_9RC6e9KZF_KTloCAAMRRbn1Ya8rc503/view" target="_blank" rel="noopener" hreflang="en"><span data-l="et">WaterFightsi üldidee (inglise keeles)</span><span data-l="en">WaterFights: the general idea</span><span data-l="zh">WaterFights 总体构想（英文）</span></a></li>
+            <li><a href="https://drive.google.com/file/d/1Pll3XRnbLVbLjVVEjw6R9f1KWID-YFP2/view" target="_blank" rel="noopener" hreflang="en"><span data-l="et">WaterFightsi reeglid (inglise keeles, eelnõu)</span><span data-l="en">WaterFights: the rules (draft)</span><span data-l="zh">WaterFights 规则（英文，草案）</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="liin">
+    <div class="wrap">
+      <h2><span data-l="et">Stiil ja õpetusliin</span><span data-l="en">Style and lineage</span><span data-l="zh">拳种与传承</span></h2>
+
+      <div class="cols">
+      <div class="alajaotus" id="stiil">
+        <h3><span data-l="et">Mis loom see veel on?</span><span data-l="en">What kind of animal is this?</span><span data-l="zh">这是个什么动物？</span></h3>
+        <p data-l="et">Palvetajaritsikas on putukas, kes haagib saagi oma esijalgadega ja hoiab seda kinni. Tema järgi on nime saanud Hiina võitluskunst 螳螂拳 (tángláng quán). Sama põhimõte on olemas ka treeningus: haakid käega paarilise käsivarre, hoiad kontakti ja tunned, kuhu ta edasi liigub.</p>
+        <p data-l="en">The praying mantis is an insect that hooks its prey with its forelegs and holds on. The Chinese martial art 螳螂拳 (tángláng quán) is named after it. The same principle is there in training: you hook your partner's forearm with your hand, keep contact and feel where they move next.</p>
+        <p data-l="zh">螳螂是一种用带钩的前肢捕捉并牢牢抓住猎物的昆虫，螳螂拳由此得名。训练中也有同样的道理：用手钩住同伴的前臂，保持接触，感觉他接下来往哪里移动。</p>
+        <p data-l="et">Ekslikult peetakse stiili olemuseks putuka liigutuste jäljendamist — sellele aitas kaasa Aasia filmikunst. Stiil ei ole siiski putuka sõnasõnaline teatraalne jäljendamine, vaid ritsika kujund avaldub eelkõige äkilises rünnakus, haaramises, haakimises ja kontakti kontrollimises.</p>
+        <p data-l="en">The style is often wrongly thought to imitate the insect's movements, an idea the Asian film industry helped along. It is not, however, a literal, theatrical imitation of an insect; rather, the mantis image is reflected above all in sudden attack, seizing, hooking and controlling contact.</p>
+        <p data-l="zh">人们常误以为这门拳术是在模仿昆虫的动作——亚洲电影助长了这种印象。然而，螳螂拳并非对昆虫的戏剧化模仿，螳螂的形象主要体现在突然进攻、擒拿、钩挂与控制接触之中。</p>
+        <p data-l="et">Stiili algusest on vastakaid andmeid. Traditsiooniliseks rajajaks peetakse Wang Langi (王朗), kuid tema täpne eluaeg ja stiili tekkeaeg ei ole ajalooliselt kindlalt teada. Tema kohta käib mitu pärimuslugu: ta olevat püüdnud õppida väljakujunenud koolkondades, kuid teda ei võetud vastu; masendunult puhates nägi ta palvetajaritsikat võitlemas ja saaki konksjalgadega püüdmas ning arendas nähtu põhjal välja oma võitlusmeetodi.</p>
+        <p data-l="en">Accounts of how the style began contradict each other. Its traditional founder is Wang Lang (王朗), but his exact lifetime and the date of the style's origin are not firmly established. Several traditional stories are told about him: he is said to have sought instruction from established martial schools and been turned away; resting in low spirits, he watched a praying mantis fight and seize its prey with its hooked forelegs, and from what he saw he developed his own fighting method.</p>
+        <p data-l="zh">关于螳螂拳的起源，各种记载互相矛盾。传统上尊王朗为创始人，但他的确切生卒年代和螳螂拳的形成年代并无确凿的史料可考。关于他的传说有多种：相传他曾求学于当时已成体系的武术门派而不被接纳；失意歇息之际，看见一只螳螂搏斗并以带钩的前肢捕捉猎物，由此悟出并创立了自己的拳法。</p>
+        <p data-l="et">Minu õpetuse aluseks on Taiji Meihua Tanglangquan (太极梅花螳螂拳). Õpetusliini järgi on selle ajalugu umbes 300–400 aastat pikk; Taiji Tanglangquan (太极螳螂拳) kasvas sellest hilisema haruna välja umbes 100–120 aastat tagasi. „Taiji“ on siin koolkonna nime osa: tunnid ei ole taijiquan'i ehk taiji võimlemise kursus.</p>
+        <p data-l="en">My teaching is based on Taiji Meihua Tanglangquan (太极梅花螳螂拳). According to the lineage, it has a history of roughly 300–400 years; Taiji Tanglangquan (太极螳螂拳) grew out of it as a later branch about 100–120 years ago. “Taiji” is part of the school's name here: these lessons are not a course in taijiquan, commonly known as tai chi.</p>
+        <p data-l="zh">我的教学以太极梅花螳螂拳为基础。据本门传承，它约有三四百年的历史；太极螳螂拳是约一百至一百二十年前从中分出的一支。这里的“太极”是流派名称的一部分，并不表示教授太极拳。</p>
+      </div>
+
+      <div class="alajaotus" id="wang">
+        <h3><span data-l="et">Meister Wang Xiuyuan</span><span data-l="en">Master Wang Xiuyuan</span><span data-l="zh">王秀远师父</span></h3>
+        <p data-l="et">Wang Xiuyuan (王秀远, sündinud 1953 Weifangis, Shandong) on Hiina wushu 6. duani meister ja Weifangi Tanglangquani vaimse kultuuripärandi esindaja. 1960. aastatel sai temast Wang Fenghe (王凤鹤) õpilane; 1972–1978 käis ta peaaegu igal laupäeval Qingdaos õppimas ja võrdlemas; 1970. aastate lõpust õppis ta üle 20 aasta Wang Yuanliangi (王元亮) ja Wang Yuanqiani (王元乾) juures. Tema õpetajate hulka kuuluvad ka Sheng Fengzhou (盛凤洲), Hao Bin (郝斌) ja Zhou Yongxiang (周永祥).</p>
+        <p data-l="et">Oma hilisemas tegevuses võrdles ta õpitud materjali quanpuga (拳谱) ning parandas seda vanemate õpetajatega nõu pidades. 1982. aastaks kogus ta riikliku inventuuri tarbeks 36 komplekti vorme. Samal aastal (1982) asutati Weifangi Taiji Meihua Tanglangquani uurimisühing (潍坊市太极梅花螳螂拳研究会). 1999 asutas ta Weifangi Jinbao wushu kooli. Tema õpetuses kohtuvad Song Zide–Wang Yushani Taiji Tanglangquani liin ja Hao perekonna Taiji Meihua Tanglangquani materjal.</p>
+        <p data-l="en">Wang Xiuyuan (王秀远, born 1953 in Weifang, Shandong) holds the 6th duan of Chinese wushu and represents Weifang Tanglangquan as an intangible cultural heritage. In the 1960s he became a disciple of Wang Fenghe (王凤鹤); from 1972 to 1978 he travelled to Qingdao almost every Saturday to study and compare; and from the late 1970s he studied for more than twenty years under Wang Yuanliang (王元亮) and Wang Yuanqian (王元乾). His teachers also include Sheng Fengzhou (盛凤洲), Hao Bin (郝斌) and Zhou Yongxiang (周永祥).</p>
+        <p data-l="en">In his later work he compared what he had learned against the quanpu (拳谱) and corrected it in consultation with older teachers. By 1982 he had compiled 36 sets of forms for the national inventory. In the same year (1982) the Weifang Taiji Meihua Tanglangquan Research Association (潍坊市太极梅花螳螂拳研究会) was founded. In 1999 he founded the Weifang Jinbao Wushu School. His teaching brings together the Song Zide–Wang Yushan line of Taiji Tanglangquan and the Hao family's Taiji Meihua Tanglangquan.</p>
+        <p data-l="zh">王秀远，1953 年生于山东潍坊，中国武术六段，潍坊螳螂拳非物质文化遗产代表性传承人。1960 年代拜王凤鹤先生为师；1972 至 1978 年几乎每个星期六赴青岛学习切磋；自 1970 年代末起，随王元亮、王元乾两位先生学习二十余年。其师承还包括盛凤洲、郝斌、周永祥诸位先生。</p>
+        <p data-l="zh">在其后来的工作中，他对照拳谱并请教老一辈拳师，校订所学。1982 年为国家武术挖掘整理工作提交三十六套拳械。同年（1982 年），潍坊市太极梅花螳螂拳研究会成立。1999 年创办潍坊金宝武术学校。其所传融汇宋子德—王玉山一系的太极螳螂拳与郝家太极梅花螳螂拳。</p>
+      </div>
+
+      </div>
+
+      <div class="alajaotus" id="vormid">
+        <h3><span data-l="et">Vormid ja vormisarjad</span><span data-l="en">Forms and form series</span><span data-l="zh">套路与套路系列</span></h3>
+        <ul class="forms">
+          <li><span class="zh" lang="zh-Hans">指路</span><span class="py">Zhǐlù</span><span class="tase"><span data-l="et">algtase</span><span data-l="en">beginner level</span><span data-l="zh">初级</span></span><span class="tr"><span data-l="et">„tee näitamine“ — sissejuhatav vorm</span><span data-l="en">"showing the way", introductory form</span><span data-l="zh">入门套路</span></span></li>
+          <li><span class="zh" lang="zh-Hans">小反车</span><span class="py">Xiǎo Fǎnchē</span><span class="tase"><span data-l="et">algtase</span><span data-l="en">beginner level</span><span data-l="zh">初级</span></span><span class="tr"><span data-l="et">„väike ümberpöörduv vanker“</span><span data-l="en">"small turning cart"</span><span data-l="zh">缠绕翻转的连贯动作</span></span></li>
+          <li><span class="zh" lang="zh-Hans">梅花路</span><span class="py">Méihuālù</span><span class="tr"><span data-l="et">„ploomiõie tee“ — Meihua keskne vorm</span><span data-l="en">"plum blossom road", the central Meihua form</span><span data-l="zh">梅花手法与步法的核心套路</span></span></li>
+          <li><span class="zh" lang="zh-Hans">连五掌</span><span class="py">Liánwǔzhǎng</span><span class="tr"><span data-l="et">„seotud viis peopesa“</span><span data-l="en">"five linked palms"</span><span data-l="zh">连贯的掌法短套</span></span></li>
+          <li><span class="zh" lang="zh-Hans">拦截</span><span class="py">Lánjié</span><span class="tase"><span data-l="et">kesktase</span><span data-l="en">intermediate level</span><span data-l="zh">中级</span></span><span class="tr"><span data-l="et">„tõkestamine ja katkestamine“ — kontakt ja vasturünnak; Meihua ja Taiji versioon (梅花拦截 · 太极拦截)</span><span data-l="en">"intercepting", contact and counter-attack; Meihua and Taiji versions (梅花拦截 · 太极拦截)</span><span data-l="zh">接触与反击的重要套路；有梅花拦截与太极拦截两种版本</span></span></li>
+          <li><span class="zh" lang="zh-Hans">崩步</span><span class="py">Bēngbù</span><span class="tase"><span data-l="et">kesktase</span><span data-l="en">intermediate level</span><span data-l="zh">中级</span></span><span class="tr"><span data-l="et">Bengbu — klassikaline võitlusvorm; Meihua ja Taiji versioon (梅花崩步 · 太极崩步)</span><span data-l="en">Bengbu, a classical fighting form; Meihua and Taiji versions (梅花崩步 · 太极崩步)</span><span data-l="zh">经典实战套路；有梅花崩步与太极崩步两种版本</span></span></li>
+          <li class="sari"><span class="zh" lang="zh-Hans">分身八肘</span><span class="py">Fēnshēn Bāzhǒu</span><span class="tase"><span data-l="et">edasijõudnute tase</span><span data-l="en">advanced level</span><span data-l="zh">高级</span></span><span class="tr"><span data-l="et">neljaosaline edasijõudnute vormisari, milles pööratakse tähelepanu lähivõitluse tehnikatele</span><span data-l="en">a four-part advanced form series with an emphasis on close-range fighting methods</span><span data-l="zh">分为四段的进阶套路系列，注重近身技法</span></span>
+            <ol class="osad">
+              <li><span class="zh" lang="zh-Hans">分身八肘一段</span><span class="py">Fēnshēn Bāzhǒu yī duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">分身八肘二段</span><span class="py">Fēnshēn Bāzhǒu èr duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">分身八肘三段</span><span class="py">Fēnshēn Bāzhǒu sān duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">分身八肘四段</span><span class="py">Fēnshēn Bāzhǒu sì duàn</span></li>
+            </ol></li>
+          <li class="sari"><span class="zh" lang="zh-Hans">摘要</span><span class="py">Zhāiyào</span><span class="tase"><span data-l="et">edasijõudnute tase</span><span data-l="en">advanced level</span><span data-l="zh">高级</span></span><span class="tr"><span data-l="et">„essents“ — edasijõudnute vormisari; õppekavas käsitletakse osi 1–6</span><span data-l="en">"the essentials", an advanced form series; the curriculum covers parts 1–6</span><span data-l="zh">进阶套路系列；本课程教授第一至第六段</span></span>
+            <ol class="osad">
+              <li><span class="zh" lang="zh-Hans">摘要一段</span><span class="py">Zhāiyào yī duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">摘要二段</span><span class="py">Zhāiyào èr duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">摘要三段</span><span class="py">Zhāiyào sān duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">摘要四段</span><span class="py">Zhāiyào sì duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">摘要五段</span><span class="py">Zhāiyào wǔ duàn</span></li>
+              <li><span class="zh" lang="zh-Hans">摘要六段</span><span class="py">Zhāiyào liù duàn</span></li>
+            </ol>
+            <span class="sari-markus"><span data-l="et">Meister Wang Xiuyuani sõnul on Zhāiyào Weifangi materjalis kümneosaline.</span><span data-l="en">According to Master Wang Xiuyuan, Zhāiyào in the Weifang material has ten parts.</span><span data-l="zh">据王秀远师父介绍，潍坊所传的摘要共有十段。</span></span></li>
+          <li class="sari"><span class="zh" lang="zh-Hans">刀 · 枪 · 剑 · 棍</span><span class="py">dāo · qiāng · jiàn · gùn</span><span class="tr"><span data-l="et">relvad: saabel, oda, sirgmõõk, kepp</span><span data-l="en">weapons: sabre, spear, straight sword, staff</span><span data-l="zh">器械四类</span></span></li>
+        </ul>
+      </div>
+
+      <div class="alajaotus" id="qinna">
+        <h3><span data-l="et">Väike ja suur qínná</span><span data-l="en">Small and Large Qínná</span><span data-l="zh">小擒拿与大擒拿</span></h3>
+        <p data-l="et">Qínná (擒拿) sisaldab haaramis-, vabastamis-, liigese kontrollimise ja vastase kontrolli alla võtmise tehnikaid. Meister Wang Xiuyuani õpetuses jaguneb qínná kümneks õppeosaks: väike qínná (小擒拿, Xiǎo Qínná) hõlmab osi 1–5 ning suur qínná (大擒拿, Dà Qínná) osi 6–10. Mõlemasse kuulub 36 tehnikat, kokku 72.</p>
+        <p data-l="en">Qínná (擒拿) comprises techniques for seizing, releasing, controlling joints and bringing an opponent under control. In Master Wang Xiuyuan's teaching, qínná is organized into ten training sections: Small Qínná (小擒拿, Xiǎo Qínná), sections 1–5, and Large Qínná (大擒拿, Dà Qínná), sections 6–10. Each group contains 36 techniques, making 72 in total.</p>
+        <p data-l="zh">擒拿包括抓握、解脱、关节控制以及制服对手的技法。按照王秀远师父的教学说明，擒拿分为十段：小擒拿为第一至第五段，大擒拿为第六至第十段。两部分各有三十六种技法，共七十二种。</p>
+        <p class="markus" data-l="et">Minu viie värava õppekava on eraldi pedagoogiline jaotus: viis väravat ja qínná kümme õppeosa ei vasta teineteisele üks-ühele.</p>
+        <p class="markus" data-l="en">My five-gate curriculum is a separate teaching structure: the five gates and the ten qínná sections do not correspond one to one.</p>
+        <p class="markus" data-l="zh">我的五关课程是另一种教学安排：五关与擒拿十段并非一一对应。</p>
+      </div>
+
+      <details class="alajaotus" id="wushu" data-sulge:et="Sulge" data-sulge:en="Close" data-sulge:zh="关闭">
+        <summary><h3><span data-l="et">Wushu ja kungfu: mis vahe on?</span><span data-l="en">Wushu and kung fu: what is the difference?</span><span data-l="zh">武术与功夫有什么区别？</span></h3></summary>
+        <div class="wushu-sisu">
+          <div data-l="et">
+            <p>Hiina keeles ei ole need kaks eri asja. 武术 (wǔshù; 武 „võitlus, sõjaline“, 术 „kunst, oskus“) on ametlik üldnimetus kõigile hiina võitluskunstidele, nii traditsioonilistele kui ka spordile. Hiina Vabariik kasutas 1920. aastate lõpust ametlikult nimetust 国术 (guóshù, „rahvuslik kunst“), mis on Taiwanis tänini käibel.</p>
+            <p>功夫 (gōngfu) ei ole aga ühegi kunsti nimi. See tähendab aja ja vaevaga omandatud oskust. Sügav gongfu võib olla ka kalligraafil või kokal. Uuskonfutsiaanlikus filosoofias tähistas sama sõna enesekasvatuse praktikat. Gongfu ei ole midagi, mida saaks osta või kiirkursusel omandada: see tekib ainult aastatepikkuse harjutamisega. Kõnekeeles tähendab 功夫 ka võitluskunsti (功夫片 „kungfufilm“, 少林功夫 „Shaolini kungfu“). Ingliskeelne kung fu tuleb Wade-Gilesi transkriptsioonist (kantoni keeles gung fu). See levis läände 1970. aastatel Bruce Lee filmide ja telesarja „Kung Fu“ kaudu.</p>
+            <p>Eristus „wushu on sport, kungfu on traditsioon“ tekkis Hiina Rahvavabariigis. Seal kujundati 1950. aastatest alates wushust standardiseeritud võistlusala: hinnatavad vormid (套路 tàolù), hiljem ka täiskontaktne 散打 (sǎndǎ). Rahvusvaheliselt hakati sõna wushu kasutama just selle spordi kohta.</p>
+            <p>Nüüdseks on eristuse omaks võtnud ka spordiorganisatsioonid. Rahvusvaheline Wushu Föderatsioon (IWUF) korraldab traditsiooniliste stiilide vormide jaoks eraldi kungfu maailmameistrivõistlusi, mille varasem nimi oli World Traditional Wushu Championships. Ühtlasi kasutab IWUF sõna kungfu sünonüümina väljendit „traditsiooniline wushu“.</p>
+            <p>Hiina keeles vastab sellele vastandus 竞技武术 (jìngjì wǔshù, võistluswushu) ja 传统武术 (chuántǒng wǔshù, traditsiooniline wushu). Palvetajaritsika harrastaja ütleks hiina keeles pigem „harrastan traditsioonilist wushut“ (我练传统武术) või lihtsalt „harrastan palvetajaritsikat“ (我练螳螂拳).</p>
+            <p><span class="lisa lisa--selgitus" role="button" tabindex="0" aria-expanded="false" data-liik="selgitus" data-laius="560" data-pealkiri="Bàishī · 拜师" data-tolge="拜师 (bàishī, trad. 拜師) tähendab sõna-sõnalt „õpetajale kummardama“: 拜 on kummardama, austust avaldama, 师 on õpetaja, meister. See on vormiline toiming, millega inimene astub meistri jüngriks (siseringi õpilaseks) ja saab tema koolkonna (师门 shīmén, sõna-sõnalt „meistri värav“) liikmeks. Meistri vaatepunktist on sama sündmuse nimi 收徒 (shōu tú, „õpilase vastuvõtmine“). Sama tava on ka Pekingi ooperis, xiangshengis (相声), käsitöös ja hiina meditsiinis.&#10;&#10;Õpilane ja jünger ei ole sama asi. Trennis käiv ja õppemaksu maksev inimene on 学生 (xuésheng) või 学员 (xuéyuán). Ta õpib, kuid ei kuulu koolkonda. Bàishī järel on ta 弟子 (dìzǐ) või 徒弟 (túdì) ning tema suhe meistriga on üles ehitatud isa ja lapse suhte eeskujul: 一日为师，终身为父, „kes on päevagi õpetaja olnud, on isa kogu eluks“. Siit ka kirjapilt 师父 („õpetaja-isa“). Sama hääldusega 师傅 tähendab lihtsalt oskusmeistrit ja on tänapäeval ka üldine viisakas pöördumine.&#10;&#10;Koolkond toimib nagu perekond:&#10;&#10;• 师兄/师姐 ja 师弟/师妹 on vanemad ja nooremad „vennad ja õed“;&#10;• 师伯 ja 师叔 on meistri vanemad ja nooremad kaasõpilased;&#10;• 师爷 on meistri meister ja 师母 meistri abikaasa.&#10;&#10;Vanemus ei sõltu east, vaid sellest, kes varem koolkonda astus (入门先后).&#10;&#10;Tseremoonia (拜师仪式) erineb koolkonniti, kuid tavaliselt kuuluvad sellesse:&#10;&#10;• 拜师帖 (bàishī tiě): kirjalik pöördumine ja tõotus, sageli punasel paberil. Sellel on õpilase nimi ja sünniandmed, soovitaja (引荐人) ja tunnistajate (见证人) nimed ning lubadus järgida koolkonna reegleid (门规 ménguī).&#10;• Austus rajajale: austust avaldatakse koolkonna rajajale (祖师 zǔshī) tema pildi või nimetahvli ees, palvetajaritsika puhul näiteks legendaarsele Wang Langile (王朗).&#10;• 磕头 (kētóu): põlvitades kummardamine nii, et otsaesine puudutab maad, tavaliselt kolm korda. Tänapäeval asendatakse see sageli kolme sügava kummardusega (三鞠躬 sān jūgōng).&#10;• 敬茶 (jìng chá): õpilane ulatab meistrile kahe käega tassi teed. Kui meister joob, on õpilane vastu võetud.&#10;• Kingitus (拜师礼): selle klassikaline nimetus on 束脩 (shùxiū, „kimp kuivatatud liha“). See pärineb Konfutsiuse ütlusest 自行束脩以上，吾未尝无诲焉 (《论语·述而》): „kes on toonud kas või kimbu kuivatatud liha, sellele pole ma õpetust kunagi keelanud“. Tänapäeval on kingituseks enamasti punane ümbrik (红包).&#10;• Meistri manitsussõnad (训话 xùnhuà): mõnes koolkonnas kantakse õpilase nimi ka liini registrisse (门谱 ménpǔ) või antakse talle põlvkonnanimi (字辈 zìbèi). Sageli järgneb pidusöök (拜师宴).&#10;&#10;Mida see tähendab. Traditsiooniliselt sai täieliku ülekande (真传 zhēnchuán) ainult jünger. Sinna kuulub ka „suust suhu, südamest südamesse“ edasiantav teadmine (口传心授). Tavaõpilasele näidati sageli vaid väliseid vorme. Põhjuse võtab kokku käsitöölistelt pärit ütlus 教会徒弟，饿死师傅: „õpeta õpilane lõpuni välja ja meister jääb nälga“.&#10;&#10;Just bàishī ahel määrab ka 师承 (shīchéng: kelle käest keegi õpetuse sai) ja liini põlvkonnaarvestuse (第X代传人). Seepärast oli valik vastastikune ja aeglane: 师访徒三年，徒访师三年, „meister uurib õpilast kolm aastat, õpilane meistrit kolm aastat“.&#10;&#10;Kohustused kehtivad mõlemat pidi. Meister vastutab õpilase õpetamise ja käitumise eest. Õpilane võlgneb austust ja ustavust (尊师重道, „austa õpetajat, väärtusta teed“), ei õpeta ilma loata edasi, toetab meistrit vanaduses ja leinab teda nagu isa. Raskeim üleastumine on 欺师灭祖, „meistri reetmine ja esivanemate hävitamine“. Selle tagajärg on koolkonnast väljaheitmine (逐出师门).&#10;&#10;Terminid, mis tõlkes kergesti segi lähevad:&#10;&#10;• 入室弟子 (rùshì dìzǐ, „sisekambrisse astunud õpilane“): kõige lähem jünger. Kujund pärineb Konfutsiuse ütlusest õpilase Zilu kohta: 由也升堂矣，未入于室也, „on saali tõusnud, kuid sisekambrisse veel mitte“ (《论语·先进》).&#10;• 记名弟子 (jìmíng dìzǐ): meistri nime alla kirja pandud, kuid lõdvema sidemega õpilane. Täpne sisu erineb koolkonniti.&#10;• 关门弟子 (guānmén dìzǐ): meistri viimane vastuvõetud õpilane, „see, kes ukse sulgeb“. Ingliskeelne closed-door disciple on mitmetähenduslik, sest seda kasutatakse nii selle kui ka 入室弟子 kohta.&#10;&#10;Tänapäeva spordiwushus (竞技武术) on 师父 asemel treener (教练 jiàoliàn). Meister Wulf ja bàishī kuuluvad traditsioonilise wushu ehk lääne mõistes kungfu maailma.">Bàishī</span> kuulub traditsioonilise wushu ehk lääne mõistes kungfu maailma, sest seal liigub teadmine liini kaudu (师承). Spordiwushu toimib spordisüsteemi kaudu: spordikool (体校 tǐxiào), treener (教练 jiàoliàn) ja sportlane (运动员 yùndòngyuán). Staatuse annavad seal võistlustulemused, mitte koht liinis.</p>
+            <p>Piir ei ole siiski range: sama inimene võib võistelda spordiwushus ja olla samal ajal mõne traditsioonilise meistri jünger. Määrav ei ole silt, vaid see, kuidas õpetus edasi antakse. Ka sõna enda tähendus sobib siia: gongfu ehk aastatega välja harjutatud oskus antakse edasi suhtes, mis on mõeldud kogu eluks.</p>
+          </div>
+          <div data-l="en">
+            <p>In Chinese these are not two different things. 武术 (wǔshù; 武 “fighting, martial”, 术 “art, skill”) is the official umbrella term for all Chinese martial arts, traditional and sporting alike. From the late 1920s the Republic of China officially used the name 国术 (guóshù, “national art”), which is still in use in Taiwan.</p>
+            <p>功夫 (gōngfu), on the other hand, is not the name of any art. It means skill acquired through time and effort. A calligrapher or a cook can also have deep gongfu. In Neo-Confucian philosophy the same word referred to the practice of self-cultivation. Gongfu is not something that can be bought or picked up on a crash course: it comes only from years of practice. In everyday speech 功夫 also means martial arts (功夫片 “kung fu film”, 少林功夫 “Shaolin kung fu”). The English word kung fu comes from the Wade-Giles romanisation (gung fu in Cantonese). The word spread to the West in the 1970s through Bruce Lee’s films and the television series “Kung Fu”.</p>
+            <p>The distinction “wushu is sport, kung fu is tradition” arose in the People’s Republic of China. There, from the 1950s onwards, wushu was shaped into a standardised competitive discipline: judged forms (套路 tàolù) and, later, full-contact 散打 (sǎndǎ) as well. Internationally, the word wushu came to be used specifically for this sport.</p>
+            <p>Sports organisations have since adopted the distinction too. The International Wushu Federation (IWUF) holds separate kung fu world championships for traditional-style forms, formerly called the World Traditional Wushu Championships. The IWUF also uses the expression “traditional wushu” as a synonym for kung fu.</p>
+            <p>In Chinese this corresponds to the contrast between 竞技武术 (jìngjì wǔshù, competitive wushu) and 传统武术 (chuántǒng wǔshù, traditional wushu). In Chinese, a praying mantis practitioner would be more likely to say “I practise traditional wushu” (我练传统武术) or simply “I practise praying mantis” (我练螳螂拳).</p>
+            <p><span class="lisa lisa--selgitus" role="button" tabindex="0" aria-expanded="false" data-liik="selgitus" data-laius="560" data-pealkiri="Bàishī · 拜师" data-tolge="拜师 (bàishī, traditional 拜師) literally means “to bow to a teacher”: 拜 means to bow or pay respect, and 师 means teacher or master. It is the formal act by which a person becomes a master’s disciple (an inner-circle student) and a member of the master’s school (师门 shīmén, literally “the master’s gate”). From the master’s point of view the same event is called 收徒 (shōu tú, “accepting a student”). The same custom exists in Peking opera, xiangsheng (相声), the crafts and Chinese medicine.&#10;&#10;A student and a disciple are not the same thing. Someone who attends classes and pays tuition fees is a 学生 (xuésheng) or 学员 (xuéyuán). They learn, but they do not belong to the school. After bàishī they become a 弟子 (dìzǐ) or 徒弟 (túdì), and their relationship with the master is modelled on that between father and child: 一日为师，终身为父, “whoever has been your teacher for even a single day is your father for life”. Hence the written form 师父 (“teacher-father”). 师傅, pronounced the same way, simply means a master of a craft or trade and is nowadays also a general polite form of address.&#10;&#10;A school works like a family:&#10;&#10;• 师兄/师姐 and 师弟/师妹 are older and younger “brothers and sisters”;&#10;• 师伯 and 师叔 are the master’s senior and junior fellow students;&#10;• 师爷 is the master’s master, and 师母 is the master’s wife.&#10;&#10;Seniority depends not on age but on who entered the school first (入门先后).&#10;&#10;The ceremony (拜师仪式) varies from school to school, but it usually includes:&#10;&#10;• 拜师帖 (bàishī tiě): a written petition and pledge, often on red paper. It bears the student’s name and birth details, the names of the sponsor (引荐人) and the witnesses (见证人), and a promise to follow the school’s rules (门规 ménguī).&#10;• Honouring the founder: respect is paid to the school’s founder (祖师 zǔshī) before his portrait or memorial tablet; in praying mantis boxing, for example, to the legendary Wang Lang (王朗).&#10;• 磕头 (kētóu): kneeling and bowing so that the forehead touches the ground, usually three times. Today this is often replaced by three deep bows (三鞠躬 sān jūgōng).&#10;• 敬茶 (jìng chá): the student offers the master a cup of tea with both hands. Once the master drinks, the student is accepted.&#10;• The gift (拜师礼): its classical name is 束脩 (shùxiū, “a bundle of dried meat”). The name comes from Confucius’s saying 自行束脩以上，吾未尝无诲焉 (《论语·述而》): “to anyone who has brought even a bundle of dried meat, I have never refused instruction”. Today the gift is usually a red envelope (红包).&#10;• The master’s words of exhortation (训话 xùnhuà): in some schools the student’s name is also entered in the lineage register (门谱 ménpǔ), or the student is given a generation name (字辈 zìbèi). A banquet (拜师宴) often follows.&#10;&#10;What it means. Traditionally, only a disciple received the full transmission (真传 zhēnchuán). This includes the knowledge passed on “by word of mouth, from heart to heart” (口传心授). Ordinary students were often shown only the outward forms. The reason is summed up in a craftsmen’s saying: 教会徒弟，饿死师傅, “teach an apprentice fully and the master goes hungry”.&#10;&#10;It is also the chain of bàishī that determines 师承 (shīchéng: from whom someone received the teaching) and the numbering of generations in the lineage (第X代传人). That is why the choice was mutual and slow: 师访徒三年，徒访师三年, “the master studies the student for three years, the student studies the master for three years”.&#10;&#10;The obligations run both ways. The master is responsible for teaching the student and for the student’s conduct. The student owes respect and loyalty (尊师重道, “honour the teacher, value the way”), does not pass the teaching on without permission, supports the master in old age and mourns him as one would a father. The gravest transgression is 欺师灭祖, “betraying the master and destroying the ancestors”. Its consequence is expulsion from the school (逐出师门).&#10;&#10;Terms that are easily confused in translation:&#10;&#10;• 入室弟子 (rùshì dìzǐ, “a student who has entered the inner chamber”): the closest, inner-circle disciple. The image comes from Confucius’s remark about his student Zilu: 由也升堂矣，未入于室也, “he has ascended to the hall, but has not yet entered the inner chamber” (《论语·先进》).&#10;• 记名弟子 (jìmíng dìzǐ): a student registered under the master’s name, but with a looser bond. What exactly this involves varies from school to school.&#10;• 关门弟子 (guānmén dìzǐ): the last student a master accepts, “the one who closes the door”. The English term closed-door disciple is ambiguous, because it is used both for this and for 入室弟子.&#10;&#10;In today’s sport wushu (竞技武术), the 师父 is replaced by a coach (教练 jiàoliàn). Master Wulf and bàishī belong to the world of traditional wushu, or kung fu in the Western sense.">Bàishī</span> belongs to the world of traditional wushu, or kung fu in the Western sense, because that is where knowledge is passed down through the lineage (师承). Sport wushu works through the sports system: the sports school (体校 tǐxiào), the coach (教练 jiàoliàn) and the athlete (运动员 yùndòngyuán). There, status comes from competition results, not from one’s place in a lineage.</p>
+            <p>The boundary is not rigid, though: the same person can compete in sport wushu and at the same time be a disciple of a traditional master. What matters is not the label but how the teaching is passed on. The meaning of the word itself fits here too: gongfu, skill honed through years of practice, is passed on within a relationship meant to last a lifetime.</p>
+          </div>
+          <div data-l="zh">
+            <p>在中文里，武术和功夫并不是两回事。“武术”（“武”指搏击、军事，“术”指技艺、本领）是中国各类搏击技艺的正式统称，既包括传统武艺，也包括竞技体育。中华民国自 1920 年代末起正式采用“国术”（意即本国之术）这一名称，在台湾沿用至今。</p>
+            <p>“功夫”却不是任何一门武艺的名称。它指花时间、下苦功才练就的本领。书法家或厨师也可以功夫深厚。在宋明理学中，同一个词还指修身的实践。功夫不是花钱买得到、速成班学得会的东西：它只能靠多年练习慢慢积累。在口语里，“功夫”也指武术（如“功夫片”“少林功夫”）。英文的 kung fu 源自威妥玛拼音（Wade-Giles）的拼写，粤语则拼作 gung fu。这个词在 1970 年代随着李小龙的电影和电视剧《功夫》（Kung Fu）传入西方并流行开来。</p>
+            <p>“wushu 是体育，kung fu 是传统”这种区分源自中华人民共和国。从 1950 年代起，武术在中国大陆被打造成标准化的竞赛项目：由裁判评分的套路，后来又增设全接触的散打。在国际上，人们开始用 wushu 一词专指这项运动。</p>
+            <p>如今，体育组织也接受了这种区分。国际武术联合会（IWUF）为传统拳种的套路单独举办世界传统武术锦标赛，其英文名称现为 World Kungfu Championships，旧称 World Traditional Wushu Championships。同时，IWUF 也把 traditional wushu（传统武术）用作 kungfu 的同义词。</p>
+            <p>在中文里，与此对应的是“竞技武术”与“传统武术”这一对概念。练螳螂拳的人多半会说“我练传统武术”，或者干脆说“我练螳螂拳”。</p>
+            <p><span class="lisa lisa--selgitus" role="button" tabindex="0" aria-expanded="false" data-liik="selgitus" data-laius="560" data-pealkiri="拜师" data-tolge="“拜师”（繁体作“拜師”）字面意思是向老师行礼：“拜”即叩拜、致敬，“师”即老师、师父。这是一种正式的仪式：行过此礼，一个人便成为师父的门内弟子，进入其师门。从师父的角度说，同一件事叫“收徒”。京剧、相声、手艺行当和中医界也有同样的规矩。&#10;&#10;学生和弟子不是一回事。来训练、交学费的人是“学生”或“学员”：他在学习，却不属于师门。拜师之后，他才成为“弟子”或“徒弟”，与师父的关系仿照父亲与子女的关系：“一日为师，终身为父”。“师父”这一写法便由此而来。读音相同的“师傅”只是指有手艺的人，如今也是一种普通的客气称呼。&#10;&#10;师门就像一个家庭：&#10;&#10;• 师兄／师姐与师弟／师妹是同门中排行在前和在后的“兄弟姐妹”；&#10;• 师伯、师叔分别是师父的师兄和师弟；&#10;• 师爷是师父的师父，师母是师父的妻子。&#10;&#10;长幼次序不看年龄，只看入门先后。&#10;&#10;拜师仪式各门不尽相同，但通常包括：&#10;&#10;• 拜师帖：书面的拜师请求和誓言，多写在红纸上。帖上写明弟子的姓名和生辰、引荐人和见证人的姓名，以及遵守门规的承诺。&#10;• 敬祖师：在本门祖师的画像或牌位前行礼致敬，例如螳螂拳敬的是传说中的王朗。&#10;• 磕头：跪地叩拜，额头触地，通常磕三个头。如今常以三鞠躬代替。&#10;• 敬茶：弟子双手向师父奉上一杯茶。师父喝了，便表示收下了这个弟子。&#10;• 拜师礼：古称“束脩”，即一束干肉。此语出自孔子“自行束脩以上，吾未尝无诲焉”（《论语·述而》），意思是：哪怕只带来一束干肉求学的人，我也从未拒绝教诲。如今的拜师礼多为红包。&#10;• 训话：师父训勉弟子。有的门派还会把弟子的名字载入门谱，或按字辈为其起名。礼成后常设拜师宴。&#10;&#10;拜师的意义。按照传统，只有弟子才能得到真传，其中也包括口传心授的内容。普通学生往往只被传授外在的套路。原因可以用一句出自手艺行的俗语概括：“教会徒弟，饿死师傅”。&#10;&#10;师承（即谁的功夫传自何人）以及门内的传承代数（第 X 代传人），也正是由一环扣一环的拜师关系决定的。因此，师徒之间的选择是双向的，而且不急于一时：“师访徒三年，徒访师三年”。&#10;&#10;师徒双方各有义务。师父有责任教导弟子，并对其品行负责。弟子对师父则负有敬重与忠诚之义（尊师重道），未经许可不得私自传授，师父年老时要奉养，师父去世后要如丧父一般为其守孝。最严重的过错是“欺师灭祖”，其后果是被逐出师门。&#10;&#10;在外文翻译中容易混为一谈的几个称谓：&#10;&#10;• 入室弟子：最亲近的弟子。这一比喻出自孔子评弟子子路的话：“由也升堂矣，未入于室也”（《论语·先进》）。&#10;• 记名弟子：名分记在师父名下、但关系较为松散的弟子。具体含义各门派不尽相同。&#10;• 关门弟子：师父收的最后一个弟子，即“关上门”的那一位。英文的 closed-door disciple 有歧义，因为它既可指关门弟子，也可指入室弟子。&#10;&#10;在当今的竞技武术中，取代“师父”的是教练。Wulf 师傅和拜师都属于传统武术的世界，也就是西方人所说的 kung fu。">拜师</span>属于传统武术的世界，也就是西方人所说的 kung fu，因为在这个世界里，知识靠师承一脉相传。竞技武术则依托体育体系运作：体校、教练和运动员。在这一体系中，地位取决于比赛成绩，而不是在传承谱系中的位置。</p>
+            <p>不过，两者的界限并不严格：同一个人可以参加竞技武术比赛，同时又是某位传统师父的弟子。起决定作用的不是标签，而是传授的方式。“功夫”一词本身的含义也与此相合：功夫，即多年苦练而成的本领，是在一段意在维系终身的关系中传承下去的。</p>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="dokumendid">
+    <div class="wrap">
+      <h2><span data-l="et">Ajajoon ja dokumendid</span><span data-l="en">Timeline and documents</span><span data-l="zh">年表与证书</span></h2>
+      <div class="cols">
+        <div>
+          <ul class="timeline">
+            <li><span class="aeg">1991–1992</span><p data-l="et">Tanglangquani kursus ja eksam Tallinnas Wang Xiuyuani juhendamisel. Hinne 良好 (hea); õigus tegutseda treenerina. Tunnistusel on 1982 asutatud Weifangi Taiji Meihua Tanglangquani uurimisühingu (潍坊市太极梅花螳螂拳研究会) pitsat; Wang Xiuyuan on tunnistusele alla kirjutanud ühingu presidendina.</p><p data-l="en">Tanglangquan course and examination in Tallinn under Wang Xiuyuan. Grade 良好 (good) and the right to work as a coach, sealed by the Weifang Taiji Meihua Tanglangquan Research Association (潍坊市太极梅花螳螂拳研究会), founded in 1982; Wang Xiuyuan signs the certificate as its president.</p><p data-l="zh">在塔林随王秀远学习螳螂拳并通过考试，成绩“良好”，获准担任教练；证书盖有 1982 年成立的潍坊市太极梅花螳螂拳研究会印章，王秀远以会长身份签发。</p></li>
+            <li><time datetime="2022">2022</time><p data-l="et">Shanghai Spordiülikooli Hiina Wushu Instituudi (上海体育学院武术学院) koolitus „Vöö ja tee“ piirkondade kõrgema taseme wushu treeneritele (一带一路高级教练员培训班) 17. oktoobrist – 5. novembrini 2022. Kavas olid vormivõistluste kohtunikureeglid ja treeningu planeerimine. Lõpetamise tunnistus, 5. november 2022.</p><p data-l="en">Training course for senior wushu coaches in the One-Belt One-Road regions (一带一路高级教练员培训班), School of Chinese Wushu, Shanghai University of Sport (上海体育学院武术学院), 17 October – 5 November 2022. The programme included the judging rules for taolu (forms) competition and training planning. Certificate of Completion, 5 November 2022.</p><p data-l="zh">2022 年 10 月 17 日至 11 月 5 日参加上海体育学院武术学院举办的“一带一路高级教练员培训班”，课程包括武术套路裁判规则和训练安排；11 月 5 日获颁结业证书。</p></li>
+            <li><time datetime="2023-07">2023</time><p data-l="et">Ametlik <span class="lisa lisa--selgitus" role="button" tabindex="0" aria-expanded="false" data-liik="selgitus" data-laius="560" data-pealkiri="Bàishī · 拜师" data-tolge="拜师 (bàishī, trad. 拜師) tähendab sõna-sõnalt „õpetajale kummardama“: 拜 on kummardama, austust avaldama, 师 on õpetaja, meister. See on vormiline toiming, millega inimene astub meistri jüngriks (siseringi õpilaseks) ja saab tema koolkonna (师门 shīmén, sõna-sõnalt „meistri värav“) liikmeks. Meistri vaatepunktist on sama sündmuse nimi 收徒 (shōu tú, „õpilase vastuvõtmine“). Sama tava on ka Pekingi ooperis, xiangshengis (相声), käsitöös ja hiina meditsiinis.&#10;&#10;Õpilane ja jünger ei ole sama asi. Trennis käiv ja õppemaksu maksev inimene on 学生 (xuésheng) või 学员 (xuéyuán). Ta õpib, kuid ei kuulu koolkonda. Bàishī järel on ta 弟子 (dìzǐ) või 徒弟 (túdì) ning tema suhe meistriga on üles ehitatud isa ja lapse suhte eeskujul: 一日为师，终身为父, „kes on päevagi õpetaja olnud, on isa kogu eluks“. Siit ka kirjapilt 师父 („õpetaja-isa“). Sama hääldusega 师傅 tähendab lihtsalt oskusmeistrit ja on tänapäeval ka üldine viisakas pöördumine.&#10;&#10;Koolkond toimib nagu perekond:&#10;&#10;• 师兄/师姐 ja 师弟/师妹 on vanemad ja nooremad „vennad ja õed“;&#10;• 师伯 ja 师叔 on meistri vanemad ja nooremad kaasõpilased;&#10;• 师爷 on meistri meister ja 师母 meistri abikaasa.&#10;&#10;Vanemus ei sõltu east, vaid sellest, kes varem koolkonda astus (入门先后).&#10;&#10;Tseremoonia (拜师仪式) erineb koolkonniti, kuid tavaliselt kuuluvad sellesse:&#10;&#10;• 拜师帖 (bàishī tiě): kirjalik pöördumine ja tõotus, sageli punasel paberil. Sellel on õpilase nimi ja sünniandmed, soovitaja (引荐人) ja tunnistajate (见证人) nimed ning lubadus järgida koolkonna reegleid (门规 ménguī).&#10;• Austus rajajale: austust avaldatakse koolkonna rajajale (祖师 zǔshī) tema pildi või nimetahvli ees, palvetajaritsika puhul näiteks legendaarsele Wang Langile (王朗).&#10;• 磕头 (kētóu): põlvitades kummardamine nii, et otsaesine puudutab maad, tavaliselt kolm korda. Tänapäeval asendatakse see sageli kolme sügava kummardusega (三鞠躬 sān jūgōng).&#10;• 敬茶 (jìng chá): õpilane ulatab meistrile kahe käega tassi teed. Kui meister joob, on õpilane vastu võetud.&#10;• Kingitus (拜师礼): selle klassikaline nimetus on 束脩 (shùxiū, „kimp kuivatatud liha“). See pärineb Konfutsiuse ütlusest 自行束脩以上，吾未尝无诲焉 (《论语·述而》): „kes on toonud kas või kimbu kuivatatud liha, sellele pole ma õpetust kunagi keelanud“. Tänapäeval on kingituseks enamasti punane ümbrik (红包).&#10;• Meistri manitsussõnad (训话 xùnhuà): mõnes koolkonnas kantakse õpilase nimi ka liini registrisse (门谱 ménpǔ) või antakse talle põlvkonnanimi (字辈 zìbèi). Sageli järgneb pidusöök (拜师宴).&#10;&#10;Mida see tähendab. Traditsiooniliselt sai täieliku ülekande (真传 zhēnchuán) ainult jünger. Sinna kuulub ka „suust suhu, südamest südamesse“ edasiantav teadmine (口传心授). Tavaõpilasele näidati sageli vaid väliseid vorme. Põhjuse võtab kokku käsitöölistelt pärit ütlus 教会徒弟，饿死师傅: „õpeta õpilane lõpuni välja ja meister jääb nälga“.&#10;&#10;Just bàishī ahel määrab ka 师承 (shīchéng: kelle käest keegi õpetuse sai) ja liini põlvkonnaarvestuse (第X代传人). Seepärast oli valik vastastikune ja aeglane: 师访徒三年，徒访师三年, „meister uurib õpilast kolm aastat, õpilane meistrit kolm aastat“.&#10;&#10;Kohustused kehtivad mõlemat pidi. Meister vastutab õpilase õpetamise ja käitumise eest. Õpilane võlgneb austust ja ustavust (尊师重道, „austa õpetajat, väärtusta teed“), ei õpeta ilma loata edasi, toetab meistrit vanaduses ja leinab teda nagu isa. Raskeim üleastumine on 欺师灭祖, „meistri reetmine ja esivanemate hävitamine“. Selle tagajärg on koolkonnast väljaheitmine (逐出师门).&#10;&#10;Terminid, mis tõlkes kergesti segi lähevad:&#10;&#10;• 入室弟子 (rùshì dìzǐ, „sisekambrisse astunud õpilane“): kõige lähem jünger. Kujund pärineb Konfutsiuse ütlusest õpilase Zilu kohta: 由也升堂矣，未入于室也, „on saali tõusnud, kuid sisekambrisse veel mitte“ (《论语·先进》).&#10;• 记名弟子 (jìmíng dìzǐ): meistri nime alla kirja pandud, kuid lõdvema sidemega õpilane. Täpne sisu erineb koolkonniti.&#10;• 关门弟子 (guānmén dìzǐ): meistri viimane vastuvõetud õpilane, „see, kes ukse sulgeb“. Ingliskeelne closed-door disciple on mitmetähenduslik, sest seda kasutatakse nii selle kui ka 入室弟子 kohta.&#10;&#10;Tänapäeva spordiwushus (竞技武术) on 师父 asemel treener (教练 jiàoliàn). Meister Wulf ja bàishī kuuluvad traditsioonilise wushu ehk lääne mõistes kungfu maailma.">bàishī</span> (拜师) Weifangis ja kanne pärimusregistrisse 《莱阳螳螂拳潍坊支传承谱》: Taiji Tanglangquani 9. põlvkonna siseringi õpilane (入室弟子).</p><p data-l="en">Formal <span class="lisa lisa--selgitus" role="button" tabindex="0" aria-expanded="false" data-liik="selgitus" data-laius="560" data-pealkiri="Bàishī · 拜师" data-tolge="拜师 (bàishī, traditional 拜師) literally means “to bow to a teacher”: 拜 means to bow or pay respect, and 师 means teacher or master. It is the formal act by which a person becomes a master’s disciple (an inner-circle student) and a member of the master’s school (师门 shīmén, literally “the master’s gate”). From the master’s point of view the same event is called 收徒 (shōu tú, “accepting a student”). The same custom exists in Peking opera, xiangsheng (相声), the crafts and Chinese medicine.&#10;&#10;A student and a disciple are not the same thing. Someone who attends classes and pays tuition fees is a 学生 (xuésheng) or 学员 (xuéyuán). They learn, but they do not belong to the school. After bàishī they become a 弟子 (dìzǐ) or 徒弟 (túdì), and their relationship with the master is modelled on that between father and child: 一日为师，终身为父, “whoever has been your teacher for even a single day is your father for life”. Hence the written form 师父 (“teacher-father”). 师傅, pronounced the same way, simply means a master of a craft or trade and is nowadays also a general polite form of address.&#10;&#10;A school works like a family:&#10;&#10;• 师兄/师姐 and 师弟/师妹 are older and younger “brothers and sisters”;&#10;• 师伯 and 师叔 are the master’s senior and junior fellow students;&#10;• 师爷 is the master’s master, and 师母 is the master’s wife.&#10;&#10;Seniority depends not on age but on who entered the school first (入门先后).&#10;&#10;The ceremony (拜师仪式) varies from school to school, but it usually includes:&#10;&#10;• 拜师帖 (bàishī tiě): a written petition and pledge, often on red paper. It bears the student’s name and birth details, the names of the sponsor (引荐人) and the witnesses (见证人), and a promise to follow the school’s rules (门规 ménguī).&#10;• Honouring the founder: respect is paid to the school’s founder (祖师 zǔshī) before his portrait or memorial tablet; in praying mantis boxing, for example, to the legendary Wang Lang (王朗).&#10;• 磕头 (kētóu): kneeling and bowing so that the forehead touches the ground, usually three times. Today this is often replaced by three deep bows (三鞠躬 sān jūgōng).&#10;• 敬茶 (jìng chá): the student offers the master a cup of tea with both hands. Once the master drinks, the student is accepted.&#10;• The gift (拜师礼): its classical name is 束脩 (shùxiū, “a bundle of dried meat”). The name comes from Confucius’s saying 自行束脩以上，吾未尝无诲焉 (《论语·述而》): “to anyone who has brought even a bundle of dried meat, I have never refused instruction”. Today the gift is usually a red envelope (红包).&#10;• The master’s words of exhortation (训话 xùnhuà): in some schools the student’s name is also entered in the lineage register (门谱 ménpǔ), or the student is given a generation name (字辈 zìbèi). A banquet (拜师宴) often follows.&#10;&#10;What it means. Traditionally, only a disciple received the full transmission (真传 zhēnchuán). This includes the knowledge passed on “by word of mouth, from heart to heart” (口传心授). Ordinary students were often shown only the outward forms. The reason is summed up in a craftsmen’s saying: 教会徒弟，饿死师傅, “teach an apprentice fully and the master goes hungry”.&#10;&#10;It is also the chain of bàishī that determines 师承 (shīchéng: from whom someone received the teaching) and the numbering of generations in the lineage (第X代传人). That is why the choice was mutual and slow: 师访徒三年，徒访师三年, “the master studies the student for three years, the student studies the master for three years”.&#10;&#10;The obligations run both ways. The master is responsible for teaching the student and for the student’s conduct. The student owes respect and loyalty (尊师重道, “honour the teacher, value the way”), does not pass the teaching on without permission, supports the master in old age and mourns him as one would a father. The gravest transgression is 欺师灭祖, “betraying the master and destroying the ancestors”. Its consequence is expulsion from the school (逐出师门).&#10;&#10;Terms that are easily confused in translation:&#10;&#10;• 入室弟子 (rùshì dìzǐ, “a student who has entered the inner chamber”): the closest, inner-circle disciple. The image comes from Confucius’s remark about his student Zilu: 由也升堂矣，未入于室也, “he has ascended to the hall, but has not yet entered the inner chamber” (《论语·先进》).&#10;• 记名弟子 (jìmíng dìzǐ): a student registered under the master’s name, but with a looser bond. What exactly this involves varies from school to school.&#10;• 关门弟子 (guānmén dìzǐ): the last student a master accepts, “the one who closes the door”. The English term closed-door disciple is ambiguous, because it is used both for this and for 入室弟子.&#10;&#10;In today’s sport wushu (竞技武术), the 师父 is replaced by a coach (教练 jiàoliàn). Master Wulf and bàishī belong to the world of traditional wushu, or kung fu in the Western sense.">bàishī</span> (拜师) ceremony in Weifang and entry in the lineage register 《莱阳螳螂拳潍坊支传承谱》 as a 9th-generation inner-circle disciple (入室弟子) of Taiji Tanglangquan.</p><p data-l="zh">七月赴潍坊正式<span class="lisa lisa--selgitus" role="button" tabindex="0" aria-expanded="false" data-liik="selgitus" data-laius="560" data-pealkiri="拜师" data-tolge="“拜师”（繁体作“拜師”）字面意思是向老师行礼：“拜”即叩拜、致敬，“师”即老师、师父。这是一种正式的仪式：行过此礼，一个人便成为师父的门内弟子，进入其师门。从师父的角度说，同一件事叫“收徒”。京剧、相声、手艺行当和中医界也有同样的规矩。&#10;&#10;学生和弟子不是一回事。来训练、交学费的人是“学生”或“学员”：他在学习，却不属于师门。拜师之后，他才成为“弟子”或“徒弟”，与师父的关系仿照父亲与子女的关系：“一日为师，终身为父”。“师父”这一写法便由此而来。读音相同的“师傅”只是指有手艺的人，如今也是一种普通的客气称呼。&#10;&#10;师门就像一个家庭：&#10;&#10;• 师兄／师姐与师弟／师妹是同门中排行在前和在后的“兄弟姐妹”；&#10;• 师伯、师叔分别是师父的师兄和师弟；&#10;• 师爷是师父的师父，师母是师父的妻子。&#10;&#10;长幼次序不看年龄，只看入门先后。&#10;&#10;拜师仪式各门不尽相同，但通常包括：&#10;&#10;• 拜师帖：书面的拜师请求和誓言，多写在红纸上。帖上写明弟子的姓名和生辰、引荐人和见证人的姓名，以及遵守门规的承诺。&#10;• 敬祖师：在本门祖师的画像或牌位前行礼致敬，例如螳螂拳敬的是传说中的王朗。&#10;• 磕头：跪地叩拜，额头触地，通常磕三个头。如今常以三鞠躬代替。&#10;• 敬茶：弟子双手向师父奉上一杯茶。师父喝了，便表示收下了这个弟子。&#10;• 拜师礼：古称“束脩”，即一束干肉。此语出自孔子“自行束脩以上，吾未尝无诲焉”（《论语·述而》），意思是：哪怕只带来一束干肉求学的人，我也从未拒绝教诲。如今的拜师礼多为红包。&#10;• 训话：师父训勉弟子。有的门派还会把弟子的名字载入门谱，或按字辈为其起名。礼成后常设拜师宴。&#10;&#10;拜师的意义。按照传统，只有弟子才能得到真传，其中也包括口传心授的内容。普通学生往往只被传授外在的套路。原因可以用一句出自手艺行的俗语概括：“教会徒弟，饿死师傅”。&#10;&#10;师承（即谁的功夫传自何人）以及门内的传承代数（第 X 代传人），也正是由一环扣一环的拜师关系决定的。因此，师徒之间的选择是双向的，而且不急于一时：“师访徒三年，徒访师三年”。&#10;&#10;师徒双方各有义务。师父有责任教导弟子，并对其品行负责。弟子对师父则负有敬重与忠诚之义（尊师重道），未经许可不得私自传授，师父年老时要奉养，师父去世后要如丧父一般为其守孝。最严重的过错是“欺师灭祖”，其后果是被逐出师门。&#10;&#10;在外文翻译中容易混为一谈的几个称谓：&#10;&#10;• 入室弟子：最亲近的弟子。这一比喻出自孔子评弟子子路的话：“由也升堂矣，未入于室也”（《论语·先进》）。&#10;• 记名弟子：名分记在师父名下、但关系较为松散的弟子。具体含义各门派不尽相同。&#10;• 关门弟子：师父收的最后一个弟子，即“关上门”的那一位。英文的 closed-door disciple 有歧义，因为它既可指关门弟子，也可指入室弟子。&#10;&#10;在当今的竞技武术中，取代“师父”的是教练。Wulf 师傅和拜师都属于传统武术的世界，也就是西方人所说的 kung fu。">拜王秀远先生为师</span>，载入《莱阳螳螂拳潍坊支传承谱》：太极螳螂拳第九代入室弟子。</p></li>
+            <li><time datetime="2024-04">2024</time><p data-l="et"><a href="https://www.meipian.cn/52eikcnv" target="_blank" rel="noopener" hreflang="zh">Weifangi klubi ülevaade õpetusliinist (hiina keeles)</a>: Weifangi Tanglangquani klubi (潍坊螳螂拳俱乐部) mälestusartikkel Wang Yushani 130. sünniaastapäevaks, aprill 2024.</p><p data-l="en"><a href="https://www.meipian.cn/52eikcnv" target="_blank" rel="noopener" hreflang="zh">The Weifang club's overview of the lineage (in Chinese)</a>: memorial article by the Weifang Tanglangquan Club (潍坊螳螂拳俱乐部) for the 130th anniversary of Wang Yushan's birth, April 2024.</p><p data-l="zh"><a href="https://www.meipian.cn/52eikcnv" target="_blank" rel="noopener" hreflang="zh">潍坊螳螂拳俱乐部对本门传承的介绍</a>：《纪念太极螳螂拳宗师王玉山先生诞辰130周年》，2024 年 4 月。</p></li>
+            <li><time datetime="2026-03-10">2026</time><p data-l="et">Hiina Wushu Assotsiatsiooni 3. duan (三段). Duanitunnistus nr T2513610008, 10. märts 2026.</p><p data-l="en">3rd duan (三段) of the Chinese Wushu Association. Duan certificate no. T2513610008, 10 March 2026.</p><p data-l="zh">2026 年 3 月 10 日获中国武术协会武术三段；段位证书编号 T2513610008。</p></li>
+            <li><time datetime="2026-10-24">2026</time><p data-l="et">Nimetamine Laiyangi Tanglangquani Arengu Edendamise Ühingu (莱阳螳螂拳发展促进会) strateegilise arengu nõunikuks (战略发展顾问). Ametikiri (聘书), 24. oktoober 2026.</p><p data-l="en">Appointed Strategic Development Adviser (战略发展顾问) of the Laiyang Tanglangquan Development Promotion Association (莱阳螳螂拳发展促进会). Letter of appointment (聘书), 24 October 2026.</p><p data-l="zh">2026 年 10 月 24 日受聘为莱阳螳螂拳发展促进会战略发展顾问（聘书）。</p></li>
+            <li><time datetime="2026-10-26">2026</time><p data-l="et">Hiina Laiyangi Taiji (Meihua) Tanglangquani kesktaseme lõputunnistus (中国莱阳太极（梅花）螳螂拳中级结业证书). Tunnistus kinnitab alg- ja kesktaseme teooria, vormide ja relvaõppe omandamist ning annab õiguse õpetada alg- ja kesktaseme vorme. Allkirjastanud meister Wang Xiuyuan, 26. oktoober 2026.</p><p data-l="en">Intermediate Completion Certificate in Chinese Laiyang Taiji (Meihua) Tanglangquan (中国莱阳太极（梅花）螳螂拳中级结业证书). The certificate confirms mastery of beginner- and intermediate-level theory, forms and weapons, and grants the right to teach beginner- and intermediate-level forms. Signed by Master Wang Xiuyuan, 26 October 2026.</p><p data-l="zh">获颁中国莱阳太极（梅花）螳螂拳中级结业证书。证书确认已掌握初、中级理论、套路和器械等内容，并同意其传授初、中级套路。王秀远师父签章，2026 年 10 月 26 日。</p></li>
+          </ul>
+        </div>
+        <div class="docs">
+          <figure>
+            <a href="/assets/kungfu/tunnistus-1991-v2.jpg"><img src="/assets/kungfu/tunnistus-1991-v2.jpg" width="1200" height="800" alt:et="Punase raamiga tunnistus: palvetajaritsika stiili kursus Tallinnas 1991–1992, sooritatud eksam, õigus tegutseda treenerina." alt:en="Red-bordered certificate: praying mantis course in Tallinn, 1991–1992, examination passed, right to work as a coach." alt:zh="红边证书：1991–1992 年塔林螳螂拳课程，考试合格，获准担任教练。" loading="lazy" decoding="async"></a>
+            <figcaption><span data-l="et">Tanglangquani kursuse tunnistus, Tallinn 1991–1992.</span><span data-l="en">Tanglangquan course certificate, Tallinn 1991–1992.</span><span data-l="zh">螳螂拳课程证书，塔林，1991–1992 年。</span></figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/kungfu/parimusregister-2023.jpg"><img src="/assets/kungfu/parimusregister-2023.jpg" width="1200" height="845" alt:et="Avatud pärimusregister aastast 2023: vasakul käsikirjaline hiinakeelne kanne pitseriga, paremal foto õpetajast ja õpilasest." alt:en="Open lineage register from 2023: a handwritten entry in Chinese with a seal on the left, a photograph of teacher and disciple on the right." alt:zh="翻开的传承谱，2023 年：左页为手写记载并盖有印章，右页为师徒合影。" loading="lazy" decoding="async"></a>
+            <figcaption><span data-l="et">Sissekanne pärimusregistris koos meistri allkirja ja pitseriga, Weifang, juuli 2023.</span><span data-l="en">Entry in the lineage register with the master's signature and seal, Weifang, July 2023.</span><span data-l="zh">传承谱中的记载，附师父签名与印章，潍坊，2023 年 7 月。</span></figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/kungfu/nounik-2026.jpg"><img src="/assets/kungfu/nounik-2026.jpg" width="1200" height="843" alt:et="Hiinakeelne ametikiri aastast 2026: nimetamine ühingu strateegilise arengu nõunikuks, all ühingu punane pitsat." alt:en="Letter of appointment in Chinese from 2026: strategic development adviser to the association, with the association's red seal." alt:zh="2026 年聘书：受聘为促进会战略发展顾问，盖有促进会红色印章。" loading="lazy" decoding="async"></a>
+            <figcaption><span data-l="et">Ametikiri (聘书): Laiyangi Tanglangquani Arengu Edendamise Ühingu strateegilise arengu nõunik, 24. oktoober 2026.</span><span data-l="en">Letter of appointment (聘书): Strategic Development Adviser of the Laiyang Tanglangquan Development Promotion Association, 24 October 2026.</span><span data-l="zh">聘书：莱阳螳螂拳发展促进会战略发展顾问，2026 年 10 月 24 日。</span></figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/kungfu/kesktase-2026.jpg"><img src="/assets/kungfu/kesktase-2026.jpg" width="1200" height="864" alt:et="Käsikirjaline hiinakeelne kesktaseme lõputunnistus aastast 2026, punase raami ja õpetaja pitseriga." alt:en="Handwritten intermediate completion certificate in Chinese from 2026, with a red border and the teacher's seal." alt:zh="2026 年手写中级结业证书，红色边框，盖有师父印章。" loading="lazy" decoding="async"></a>
+            <figcaption><span data-l="et">Kesktaseme lõputunnistus: alg- ja kesktaseme teooria, vormid ja relvad. Õigus õpetada alg- ja kesktaseme vorme. Meister Wang Xiuyuani allkiri ja pitser, 26. oktoober 2026.</span><span data-l="en">Intermediate Completion Certificate: beginner- and intermediate-level theory, forms and weapons. Right to teach beginner- and intermediate-level forms. Signed and sealed by Master Wang Xiuyuan, 26 October 2026.</span><span data-l="zh">中级结业证书：初、中级理论、套路与器械。获准传授初、中级套路。王秀远师父签章，2026 年 10 月 26 日。</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kontakt">
+    <div class="wrap">
+      <h2><span data-l="et">Küsi esimese tunni aega</span><span data-l="en">Ask about a first lesson</span><span data-l="zh">预约第一节课</span></h2>
+      <p data-l="et">Helista või kirjuta. Lisa paar sõna oma eesmärgi kohta ja ajad, mis sulle sobivad.</p>
+      <p data-l="en">Call or write. Add a few words about your goal and the times that suit you.</p>
+      <p data-l="zh">请打电话或写信，并简单说明你的目标和方便的时间。</p>
+      <address class="contact">
+        <div class="item"><small><span data-l="et">Helista</span><span data-l="en">Call</span><span data-l="zh">电话</span></small><a href="tel:+3725105573">+372 510 5573</a></div>
+        <div class="item"><small><span data-l="et">Kirjuta</span><span data-l="en">Write</span><span data-l="zh">写信</span></small><a id="epost" data-u="meister.wulf" data-d="pm.me" data-subject:et="Kung fu: esimese tunni aeg" data-subject:en="Kung fu: first lesson" data-subject:zh="功夫：预约第一节课">meister.wulf [at] pm.me</a>
+          <button type="button" class="kopeeri" hidden data-valmis:et="Aadress on kopeeritud" data-valmis:en="Address copied" data-valmis:zh="地址已复制"><span data-l="et">Kopeeri aadress</span><span data-l="en">Copy address</span><span data-l="zh">复制地址</span></button><span class="kopeeritud" role="status"></span></div>
+        <div class="item"><small><span data-l="et">Koht</span><span data-l="en">Place</span><span data-l="zh">地点</span></small><span data-l="et">Veskimöldre, Alliku küla, Saue vald, Eesti</span><span data-l="en">Veskimöldre, Alliku village, Saue Parish, Estonia</span><span data-l="zh">爱沙尼亚 Saue 区 Alliku 村 Veskimöldre</span></div>
+      </address>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Meisterwulf</span>
+    <nav aria-label="Meisterwulf">
+      <a href="/" data-keep-lang>Meisterwulf</a>
+      <a href="/shoemaker.html" data-keep-lang><span data-l="et">Kingsepp</span><span data-l="en">Shoemaker</span><span data-l="zh">鞋匠</span></a>
+      <a href="/{{lang}}/mantis/" class="is-here" aria-current="page"><span data-l="et">Kung fu</span><span data-l="en">Kung fu</span><span data-l="zh">功夫</span></a>
+      <a href="/books.html" data-keep-lang><span data-l="et">Raamatud</span><span data-l="en">Books</span><span data-l="zh">书</span></a>
+    </nav>
+    <a class="fb" href="https://www.facebook.com/meister.von.wulf" target="_blank" rel="noopener" aria-label="Facebook: Meister von Wulf"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4z"/></svg><span>Facebook</span></a>
+  </div>
+</footer>
+
+<script src="{{v:/assets/tolge.js}}"></script>
+<script src="{{v:/assets/mantis.js}}"></script>
+</body>
+</html>
