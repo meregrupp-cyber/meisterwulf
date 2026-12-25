@@ -115,7 +115,7 @@ function jsonld(html, lang) {
     "@graph": [
       { "@type": "WebPage", "@id": url(lang), url: url(lang), name: title, description, inLanguage: HREFLANG[lang], mainEntity: { "@id": `${url(lang)}#teenus` } },
       { "@type": "Service", "@id": `${url(lang)}#teenus`, name, description, url: url(lang),
-        areaServed: { "@type": "Place", name: { et: "Alliku küla, Saue vald, Eesti", en: "Alliku village, Saue Parish, Estonia", zh: "爱沙尼亚 Saue 区 Alliku 村" }[lang] } },
+        areaServed: { "@type": "Place", name: { et: "Veskimöldre, Alliku küla, Saue vald, Eesti", en: "Veskimöldre, Alliku village, Saue Parish, Estonia", zh: "爱沙尼亚 Saue 区 Alliku 村 Veskimöldre" }[lang] } },
     ],
   };
   return `<script type="application/ld+json">\n${JSON.stringify(data, null, 2)}\n</script>`;
