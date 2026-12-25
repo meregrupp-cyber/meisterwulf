@@ -23,7 +23,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="/assets/landing/bg.jpg" imagesrcset="/assets/landing/bg-1456.jpg 1456w, /assets/landing/bg.jpg 2912w" imagesizes="100vw">
 <link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v=07b17b85"></script>
 
 <style>
 /* ---------------------------------------------------------------
@@ -336,7 +336,7 @@ body.landing::before{
       <span class="sr-only"><span data-l="et">Kingsepp — jalatsite valmistamine</span><span data-l="en">Shoemaker — bespoke footwear</span><span data-l="zh">鞋匠 — 定制鞋履</span></span>
       <span class="hit" style="clip-path:polygon(0.3% 97.1%, 7.3% 16.6%, 8.5% 14.6%, 19.2% 11.8%, 68.2% 0.3%, 70.8% 0.7%, 72.3% 3.5%, 86.8% 37.6%, 99.9% 69.3%, 99.6% 71.9%, 98.0% 72.8%, 93.7% 74.4%, 49.0% 88.0%, 6.8% 99.1%, 1.3% 99.8%, 0.3% 98.4%)"></span>
     </a>
-    <a class="piece card" href="/mantis.html" data-page="mantis" aria-disabled="true" style="--px:768;--py:39;--pw:607;--ph:661;--z:2">
+    <a class="piece card" href="/en/mantis/" data-lang-href="/{lang}/mantis/" data-page="mantis" aria-disabled="true" style="--px:768;--py:39;--pw:607;--ph:661;--z:2">
       <img src="/assets/landing/mantis-card.webp" width="698" height="760" alt="" decoding="async">
       <span class="sr-only"><span data-l="et">Kung fu — palvetajaritsika stiil</span><span data-l="en">Kung fu — praying mantis style</span><span data-l="zh">功夫 — 螳螂拳</span></span>
       <span class="hit" style="clip-path:polygon(1.0% 7.9%, 1.3% 6.6%, 2.9% 5.5%, 80.7% 2.5%, 82.4% 4.3%, 97.4% 92.4%, 96.3% 93.4%, 12.8% 97.5%, 10.3% 96.6%, 9.6% 94.2%)"></span>
@@ -430,7 +430,8 @@ body.landing::before{
       o.classList.remove("is-wave");
       o.classList.add(o === c ? "is-chosen" : "is-gone");
     });
-    var url = c.getAttribute("href") + "?lang=" + lang;
+    /* kung fu lehel on igal keelel oma aadress, teised lehed saavad keele parameetriga */
+    var url = c.hasAttribute("data-lang-href") ? MW.langHref(c, lang) : c.getAttribute("href") + "?lang=" + lang;
     setTimeout(function () { location.href = url; }, reduce ? 400 : 2000);
   }
 

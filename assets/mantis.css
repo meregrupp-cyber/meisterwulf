@@ -1,0 +1,158 @@
+/* Kung fu lehed (/et/mantis/, /en/mantis/, /zh/mantis/) — täiendab site.css-i.
+   Tint ja tuhk, messingust valgus, suur vesimärk 螳螂拳. */
+body.page-mantis{
+  font-size:1.0625rem;
+  line-height:1.6;
+  background:
+    radial-gradient(70% 55% at 85% 12%, rgba(201,162,39,.16), transparent 60%),
+    radial-gradient(60% 50% at 8% 90%, rgba(31,46,74,.55), transparent 60%),
+    linear-gradient(170deg, #0d1014 0%, #0a0908 55%, #050403 100%);
+  background-attachment:fixed;
+}
+.page-mantis :focus-visible{ outline:2px solid var(--brass-light); outline-offset:3px; }
+.page-mantis [id]{ scroll-margin-top:16px; }
+.page-mantis section[id]{ scroll-margin-top:0; }
+
+.otse{ position:absolute; left:12px; top:-80px; z-index:70; padding:.6em 1em; background:#0a0908; border:1px solid var(--brass); border-radius:4px; }
+.otse:focus{ top:12px; }
+
+/* päiserida: vapp ja keelevalik. Kerib lehega kaasa, seega ei kata kunagi teksti. */
+.pais{ position:relative; z-index:2; padding:clamp(10px, 1.8vh, 20px) 0 0; }
+.pais .wrap{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.pais .wulf{ position:static; flex-direction:row; gap:.7em; border:0; }
+.pais .wulf img{ width:clamp(40px, 4.6vw, 62px); }
+.pais .wulf-caption{ font-size:.8rem; line-height:1.3; letter-spacing:.06em; text-indent:0; text-transform:none; }
+.pais .langbar{ position:static; }
+.pais .langbar a{ display:block; margin-left:clamp(-10px, -.8vw, -5px); border:0; }
+.pais .langbar a:first-child{ margin-left:0; }
+.pais .langbar img{ width:clamp(54px, 6vw, 86px); opacity:.6; }
+.pais .langbar a:hover img, .pais .langbar a:focus-visible img{ opacity:.9; }
+.pais .langbar a.is-active img{ opacity:1; filter:drop-shadow(0 4px 10px rgba(0,0,0,.7)) drop-shadow(0 0 12px rgba(232,201,122,.45)); }
+
+/* avavaade: pakkumine, koht ja nupud enne pilti */
+.page-mantis .hero{ overflow:hidden; padding:clamp(14px, 3.4vh, 40px) 0 clamp(26px, 5vh, 56px); }
+.page-mantis .hero .wrap{ position:relative; z-index:1; }
+.page-mantis .hero-grid{ grid-template-columns:minmax(0, 1.6fr) minmax(0, .8fr); gap:clamp(24px, 4vw, 56px); }
+.page-mantis .kicker{ letter-spacing:.16em; font-size:.875rem; text-transform:none; }
+.page-mantis h1{ font-size:clamp(1.9rem, 4.3vw, 3.2rem); line-height:1.1; letter-spacing:.01em; overflow-wrap:break-word; }
+.page-mantis h1:lang(zh){ letter-spacing:.06em; }
+.koos, .page-mantis .wulf-caption:lang(zh){ white-space:nowrap; }
+.page-mantis .lede{ color:var(--parchment); font-size:clamp(1.0625rem, 1.5vw, 1.2rem); max-width:40em; }
+.page-mantis .btn{ text-transform:none; letter-spacing:.03em; font-size:1rem; text-align:center; justify-content:center; }
+.page-mantis .photo-tilt{ width:auto; max-width:100%; max-height:min(58vh, 440px); transform:rotate(3deg); }
+.page-mantis .photo-tilt:hover{ transform:rotate(1deg) scale(1.02); }
+.watermark{
+  position:absolute; right:-.05em; top:0; z-index:0; margin:0;
+  font-family:var(--font-zh); font-size:clamp(9rem, 26vw, 24rem); line-height:.9; letter-spacing:-.02em;
+  color:transparent; -webkit-text-stroke:1px rgba(232,201,122,.14); text-stroke:1px rgba(232,201,122,.14);
+  user-select:none; pointer-events:none; writing-mode:vertical-rl;
+}
+
+/* sisukord */
+.sisukord{ padding-bottom:clamp(20px, 4vh, 40px); }
+.sisukord ol{ display:flex; flex-wrap:wrap; gap:10px; margin:0; padding:0; list-style:none; }
+.sisukord a{ display:block; padding:.5em 1em; border:1px solid rgba(232,201,122,.28); border-radius:999px; background:rgba(0,0,0,.25); font-size:.95rem; line-height:1.35; }
+.sisukord a:hover{ border-color:var(--brass-light); }
+
+/* tekst */
+.page-mantis h3{ line-height:1.3; }
+.page-mantis .cols{ grid-template-columns:repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.naide{ margin-bottom:1.3em; padding:clamp(18px, 2.4vw, 28px); }
+.tund{ margin:0; padding-left:1.4em; }
+.tund li{ margin-bottom:.6em; padding-left:.2em; }
+.tund li::marker{ color:var(--brass-light); }
+.nimi{ font-size:1.3rem; color:var(--brass-light); }
+.markus{ font-size:.95rem; color:var(--parchment-dim); }
+.cols + .alajaotus, .alajaotus + .alajaotus{ margin-top:clamp(28px, 5vh, 48px); }
+.cols > .alajaotus{ margin-top:0; }
+
+/* võtmefaktid */
+.keyfacts{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 215px), 1fr)); gap:14px; margin:1.6em 0 0; padding:0; list-style:none; }
+.keyfacts li{ padding:16px 18px; border:1px solid rgba(232,201,122,.3); border-radius:6px; background:linear-gradient(180deg, rgba(232,201,122,.12), rgba(232,201,122,.04)); }
+.keyfacts b{ display:block; margin-bottom:.2em; font-weight:400; font-size:1.25rem; line-height:1.3; color:var(--brass-light); }
+
+/* viis väravat */
+.varavad{ width:100%; margin:1.4em 0; border-collapse:collapse; }
+.varavad caption{ padding-bottom:.7em; text-align:left; font-size:.95rem; color:var(--parchment-dim); }
+.varavad th, .varavad td{ padding:.85em 1em; text-align:left; vertical-align:top; font-weight:400; border-top:1px solid rgba(232,201,122,.2); }
+.varavad thead th{ padding-top:.3em; padding-bottom:.5em; border-top:0; color:var(--brass-light); font-size:.95rem; }
+.varavad tbody th{ width:9.5em; white-space:nowrap; }
+.varavad tbody tr{ background:rgba(232,201,122,.06); }
+.varavad tbody tr.edasi{ background:none; }
+.varavad .nr{ display:inline-block; min-width:1.1em; font-size:1.3rem; color:var(--brass-light); }
+.varavad .zh{ font-size:1.25rem; }
+.varavad .py{ display:block; padding-left:1.45rem; font-size:.9rem; color:var(--parchment-dim); }
+.varavad .vorm{ display:block; margin-top:.25em; font-size:.95rem; color:var(--parchment-dim); }
+
+.offer{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:18px; }
+
+/* vormid */
+.forms{ display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap:10px; list-style:none; margin:0; padding:0; }
+.forms li{ padding:12px 14px; border:1px solid rgba(232,201,122,.18); border-radius:4px; background:rgba(0,0,0,.3); }
+.forms .zh{ font-size:1.2rem; color:var(--parchment); }
+.forms .py{ display:block; color:var(--brass-light); font-size:.95rem; }
+.forms .tr{ display:block; color:var(--parchment-dim); font-size:.92rem; line-height:1.5; }
+.forms .tase{ display:block; margin-top:.15em; font-size:.875rem; color:var(--brass); }
+.forms .sari{ grid-column:1 / -1; }
+.forms .osad{ display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap:.3em 1.4em; margin:.7em 0 0; padding:0; list-style:decimal inside; }
+.forms .osad li{ padding:0; border:0; border-radius:0; background:none; color:var(--parchment-dim); }
+.forms .osad li::marker{ color:var(--brass); }
+.forms .osad .zh{ font-size:1rem; }
+.forms .osad .py{ display:inline; margin-left:.4em; font-size:.9rem; }
+.forms .sari-markus{ display:block; margin-top:.7em; font-size:.92rem; color:var(--parchment-dim); }
+
+/* wushu ja kungfu: avatav lõik, mille mantis.js oskab näidata ka aknas */
+#wushu{ border:1px solid rgba(232,201,122,.25); border-radius:6px; background:rgba(0,0,0,.25); }
+#wushu summary{ padding:14px 18px; cursor:pointer; color:var(--brass-light); }
+#wushu summary h3{ display:inline; margin:0; }
+#wushu .wushu-sisu{ padding:4px 18px 18px; }
+
+/* ajajoon */
+.timeline{ list-style:none; margin:0; padding:0 0 0 22px; border-left:1px solid rgba(232,201,122,.35); display:grid; gap:22px; }
+.timeline li{ position:relative; }
+.timeline li::before{ content:""; position:absolute; left:-27px; top:.55em; width:9px; height:9px; border-radius:50%; background:var(--brass); box-shadow:0 0 0 3px #0a0908, 0 0 14px rgba(232,201,122,.7); }
+.timeline time, .timeline .aeg{ display:block; font-size:1rem; letter-spacing:.08em; color:var(--brass-light); }
+.timeline p{ margin:.1em 0 0; }
+.page-mantis .docs{ grid-template-columns:repeat(auto-fit, minmax(min(100%, 230px), 1fr)); align-content:start; }
+.page-mantis .docs a{ display:block; border:0; }
+.page-mantis .docs a:hover img{ border-color:var(--brass-light); }
+.page-mantis .docs figcaption{ font-size:.92rem; }
+
+/* kontakt */
+.page-mantis .contact{ margin-top:1.4em; font-style:normal; }
+.page-mantis .contact .item small{ font-size:.9rem; letter-spacing:.04em; text-transform:none; color:var(--brass-light); }
+.page-mantis .contact .item a{ font-size:1.25rem; overflow-wrap:anywhere; }
+.page-mantis .contact .item a[href]{ border-bottom:1px solid rgba(232,201,122,.4); }
+.kopeeri{ display:block; margin-top:.7em; padding:.4em 1em; border:1px solid rgba(232,201,122,.5); border-radius:999px; background:none; color:var(--brass-light); font:inherit; font-size:.92rem; cursor:pointer; }
+.kopeeri[hidden]{ display:none; }
+.kopeeri:hover{ color:var(--parchment); border-color:var(--parchment); }
+.kopeeritud{ display:block; min-height:1.5em; font-size:.92rem; color:var(--parchment-dim); }
+
+.page-mantis .foot{ font-size:.92rem; }
+.page-mantis .fb{ font-size:.875rem; letter-spacing:.06em; text-transform:none; }
+.page-mantis .foot nav a{ font-size:.92rem; letter-spacing:.06em; text-transform:none; }
+
+/* selgitusaken (loob mantis.js) */
+.selgitus{ position:fixed; inset:0; z-index:100; display:flex; align-items:center; justify-content:center; padding:max(10px, 3vh) max(10px, 3vw); background:rgba(6,4,3,.92); animation:sel-in .25s ease; }
+.selgitus[hidden]{ display:none; }
+.selgitus-paneel{ position:relative; width:min(780px, 100%); max-height:100%; overflow:auto; padding:clamp(24px, 4vw, 48px); border:1px solid rgba(232,201,122,.4); border-radius:6px; background:linear-gradient(170deg, #0d1014 0%, #0a0908 60%, #050403 100%); box-shadow:0 40px 80px -30px rgba(0,0,0,1); }
+.selgitus-paneel h2{ padding-right:48px; }
+.selgitus-paneel p{ max-width:none; }
+.selgitus-sulge{ position:absolute; top:14px; right:14px; width:44px; height:44px; border:1px solid rgba(232,201,122,.4); border-radius:50%; background:rgba(11,8,5,.5); color:var(--brass-light); font:1.5rem/1 var(--font-serif); cursor:pointer; }
+.selgitus-sulge:hover{ color:var(--parchment); border-color:var(--parchment); }
+@keyframes sel-in{ from{ opacity:0; } to{ opacity:1; } }
+.tolge-mull{ z-index:130; }   /* bàishī mull ka akna peal */
+
+@media (max-width: 760px){
+  .watermark{ -webkit-text-stroke-color:rgba(232,201,122,.07); }   /* tekst on siin vesimärgi peal */
+  .page-mantis .hero-grid{ grid-template-columns:1fr; }
+  .page-mantis .hero-grid > :last-child{ order:0; }
+  .page-mantis .photo-tilt{ max-height:300px; }
+  .page-mantis .btn-row .btn{ flex:1 1 15em; }
+}
+@media (max-width: 480px){
+  .pais .wulf-caption{ max-width:7.2em; padding:.3em .7em; border-radius:12px; white-space:normal; }
+  .page-mantis .kicker{ letter-spacing:.04em; }
+  .varavad th, .varavad td{ padding:.8em .5em; }
+  .varavad tbody th{ width:auto; }
+}
